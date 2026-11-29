@@ -172,7 +172,12 @@ The commits listed in Assets in Scope are the competition baseline. The codebase
 
 __Mid-Contest Changelog__
 
-Each entry lists the UTC timestamp, the PR or commit, and the issue it fixes. No entries yet.
+Each entry lists the date (UTC), the PR or commit, and the issue it fixes. Reports of an issue submitted on or before its entry's date remain eligible, including as duplicates.
+- 24 Nov 2026: [base/base#6724](https://github.com/base/base/pull/6724), forwarder batches can exceed the client request size limit (KI-59).
+- 24 Nov 2026: [base/base#6726](https://github.com/base/base/pull/6726), validity transactions stay pending after their sender can no longer pay (KI-60).
+- 24 Nov 2026: [base/base#6728](https://github.com/base/base/pull/6728), destroyed-account wakes scan every parked storage blocker (KI-61).
+- 29 Nov 2026: [base/base#6683](https://github.com/base/base/pull/6683), proof reads served from a reorged branch, and history replace below the earliest block (KI-62).
+- 29 Nov 2026: [base/base#6730](https://github.com/base/base/pull/6730), proofs store left on an orphaned tip after an unclean stop (KI-63).
 
 __KYC Requirement__
 
@@ -482,7 +487,10 @@ __Issues reported in public repositories__
 | KI-59 | Forwarder batches can exceed the client request size limit | The transaction forwarder closes a batch only when it reaches max_batch_size transactions (100 by default). A batch of large transactions can encode to more than the HTTP client's request size limit (10 MiB by default). The client then refuses it, and after its retries the whole batch is dropped, including honest transactions in it. Present at the competition commit. | Fix public in #6724 (v1.5.7 release) on 24 Nov 2026: batches also close at the request size limit. |
 | KI-60 | Validity transactions stay pending after their sender can no longer pay | The validity pool tracked sender balances only to back coinbase tips. An EIP-1559 validity transaction whose sender's balance fell below its cost after admission stayed pending until its block bound, so the builder kept executing and skipping it on every block. Present at the competition commit. | Fix public in #6726 (v1.5.7 release) on 24 Nov 2026: a balance drop removes the validity transactions the sender can no longer pay. |
 | KI-61 | Destroyed-account wakes scan every parked storage blocker | When a transaction destroys an account's storage, the parked predicate index woke that account's storage-blocked transactions by scanning every storage blocker in the index, so the cost grew with all parked storage keys rather than the account's own. The builder also recorded one bucket-depth sample per index bucket on every build. Present at the competition commit. | Fix public in #6728 (v1.5.7 backport) on 24 Nov 2026: storage blockers are indexed by address, and bucket statistics are sampled once per build. |
+| KI-62 | Proof reads served from a reorged branch, and history replace below the earliest block | Two proofs-history defects. For a short window after a reorg, eth_getProof and the witness endpoints could return values from the abandoned branch while the proofs store still held it. Separately, replace_updates in the MDBX and RocksDB stores accepted a common block below the earliest stored block instead of refusing it, as unwind_history does. Present at the competition commit. | Fix public in [#6683](https://github.com/base/base/pull/6683) since 19 Nov 2026 (merged 24 Nov 2026). Listed in the Mid-Contest Changelog on Nov 29th; reports submitted before then remain eligible. |
+| KI-63 | Proofs store left on an orphaned tip after an unclean stop | After an unclean stop (OOM kill, SIGKILL or host crash), the proofs-history ExEx could keep blocks above the execution client's persisted tip, on a branch the chain abandoned while the node was down. Nothing detected it on restart: eth_getProof answered from the abandoned branch at those heights, and the store did not advance until a manual proofs unwind. Present at the competition commit. | Fix public in [#6730](https://github.com/base/base/pull/6730) since 24 Nov 2026 (merged 25 Nov 2026): on startup, the store unwinds a non-canonical tip. Listed in the Mid-Contest Changelog on Nov 29th; reports submitted before then remain eligible. |
 | P-01 | RPC and metrics hang reported on v1.5.1 | On v1.5.1, blocking-thread exhaustion after about six hours made state RPCs and metrics hang while block following continued. Whether it reproduces at the competition commit is not established. Covers this blocking-thread mechanism only; other RPC hangs are not excluded. | Closed as not planned; no fix identified. [#6230](https://github.com/base/base/issues/6230) |
+
 
 __Audit findings, documented limitations and specification differences__
 
