@@ -108,8 +108,9 @@ Payouts are handled by the __Livepeer__ team directly and are denominated in USD
 
 (none)
 
-## Known issues (6)
+## Known issues (7)
 
+- Delegators' griefing scenarios related to early earnings or reward claims in BondingManager (https://github.com/livepeer/protocol/issues/672)
 - ETH payouts through Minter.trustedWithdrawETH fail for recipients that need more than the 2,300-gas stipend (https://github.com/livepeer/protocol/issues/668)
 - L2Migrator.claimStake can mark a delegator with no delegate as migrated without bonding their stake (https://github.com/livepeer/protocol/issues/667)
 - LivepeerGovernor allows proposals with zero opinionated votes to succeed, and proposals with 1 wei "against" / 0 "for" votes can succeed if quorum is met via "abstain" votes. (https://github.com/livepeer/protocol/issues/654)

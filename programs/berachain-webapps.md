@@ -9,7 +9,7 @@
 - PoC required for: websites_and_applications - critical, websites_and_applications - high, websites_and_applications - medium, websites_and_applications - low
 - End date: (none)
 
-## Assets in scope (12)
+## Assets in scope (11)
 
 - [websites_and_applications] https://api.berachain.com/
 - [websites_and_applications] https://berachain.com
@@ -22,7 +22,6 @@
 - [websites_and_applications] https://nftbridge.berachain.com
 - [websites_and_applications] https://rfb.berachain.com
 - [websites_and_applications] https://rpc.berachain.com
-- [websites_and_applications] https://safe.berachain.com
 
 ## Asset notes
 
