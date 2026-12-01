@@ -480,6 +480,10 @@ All Categories
 
 * Governance misconfiguration-specific issues.
 
+* **Malicious CosmWasm contracts (from November 30, 2026).** Reports where the attack depends on deploying a malicious contract are out of scope. Chains should restrict code upload to governance or an allowlist (wasmd `code_upload_access` set to `ACCESS_TYPE_NOBODY` or `ACCESS_TYPE_ANY_OF_ADDRESSES`). That vetting step is the control for keeping malicious code off chain. This applies whether or not a given chain has restricted uploads.
+    * Still in scope: vulnerabilities an attacker can trigger without deploying their own contract, for example through contracts already stored on chain, transactions, queries, or IBC packets.
+    * Reports submitted before November 30, 2026 are assessed under the scope that applied when they were submitted.
+
 * Package registry or dependency management issues without Cosmos-specific exploit PoCs, and dependency vulnerability reports without demonstrated impact on in-scope systems.
 
 * Scanner-generated, automated, or informational-only reports without demonstrated impact.
