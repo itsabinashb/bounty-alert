@@ -7,7 +7,7 @@
 - Invite only: no
 - Program type: Blockchain/DLT, Smart Contract
 - PoC required for: blockchain_dlt - critical, blockchain_dlt - high, blockchain_dlt - medium, blockchain_dlt - low, smart_contract - critical, smart_contract - high, smart_contract - medium
-- End date: 2026-12-03T23:00:00.000Z
+- End date: 2026-12-03T23:59:00.000Z
 
 ## Assets in scope (4)
 

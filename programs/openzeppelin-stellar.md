@@ -76,7 +76,8 @@ __Reward Payment Terms__
 
 (none)
 
-## Known issues (2)
+## Known issues (3)
 
 - Added the signing contract as part of `AuthDigestPreimage` (https://github.com/OpenZeppelin/stellar-contracts/pull/868)
+- Library bounds that exceed Stellar network limits, and values with no bound are already tracked by this issue (https://github.com/OpenZeppelin/stellar-contracts/issues/909)
 - This issue is being addressed in the following PR. (https://github.com/OpenZeppelin/stellar-contracts/pull/837)
