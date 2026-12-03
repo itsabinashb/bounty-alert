@@ -59,8 +59,8 @@
 - [blockchain_dlt] Low: maxReward=$2,500, minReward=$1,000, rewardModel=range
 - [smart_contract] Critical: maxReward=$250,000, minReward=$15,000, rewardCalculationPercentage=10, rewardModel=range
 - [smart_contract] High: maxReward=$15,000, minReward=$5,000, rewardModel=range
-- [smart_contract] Medium: maxReward=$5,000, minReward=$2,500, rewardModel=range
-- [smart_contract] Low: maxReward=$2,500, minReward=$1,000, rewardModel=range
+- [smart_contract] Medium: fixedReward=$2,500, rewardModel=fixed
+- [smart_contract] Low: fixedReward=$1,000, rewardModel=fixed
 
 ## Reward notes
 

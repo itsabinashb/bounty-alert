@@ -16,11 +16,11 @@
 - [smart_contract] https://github.com/pancakeswap/infinity-universal-router — Pancakeswap Infinity Router
 - [smart_contract] https://github.com/pancakeswap/pancake-swap-periphery — Pancakeswap V2 Periphery
 - [smart_contract] https://github.com/pancakeswap/pancake-v3-contracts — Pancakeswap V3
-- [websites_and_applications] https://pancakeswap.finance/
+- [websites_and_applications] https://pancake.xyz
 
 ## Asset notes
 
-Please note that for Website/App, only [https://pancakeswap.finance](https://pancakeswap.finance) is in scope. Other subdomains are not in scope.
+Please note that for Website/App, only [https://pancake.xyz](https://pancake.xyz) is in scope. Other subdomains are not in scope.
 
 OFT related contracts are not in the scope of this program, unless the logic is specific to PancakeSwap’s implementation.
 

@@ -9,22 +9,18 @@
 - PoC required for: smart_contract - critical, smart_contract - high
 - End date: (none)
 
-## Assets in scope (16)
+## Assets in scope (12)
 
 - [smart_contract] https://etherscan.io/address/0x0aF56aFBDDCb140323445BD7211Ba90E54e5FD1C — aPT22Oct2026 Wrapper
 - [smart_contract] https://etherscan.io/address/0x0acd3A3c8Ab6a5F7b5A594C88DFa28999dA858aC — Vault Manager
 - [smart_contract] https://etherscan.io/address/0x229fE10bC00bBE99Ac99703647D4f74F31605e91 — Aave V3 Deleverage Operator
 - [smart_contract] https://etherscan.io/address/0x75029a47f28550C93Ad5A3BbD2d9b5315204B561 — aWSTETH Intermediate Credit Vault
-- [smart_contract] https://etherscan.io/address/0x7613D202Af490c3d1cE1873b0a7022a34E89815f — eWSTETH Intermediate Credit Vault
 - [smart_contract] https://etherscan.io/address/0x79CF33e623555E899d4EE122b9BfA0214fa5A4A1 — aPT22Oct2026 Intermediate Credit Vault
 - [smart_contract] https://etherscan.io/address/0x868a21426852A775395d4b90De23B3e3E662bd78 — Aave V3 Teleport Operator
-- [smart_contract] https://etherscan.io/address/0x87b8081A3ace680f35125F469526Ac10f5418Ca7 — eWETH Intermediate Credit Vault
 - [smart_contract] https://etherscan.io/address/0xB5Eb1d005e389Bef38161691E2083b4d86FF647a — Intermediate Vault Factory
 - [smart_contract] https://etherscan.io/address/0xFaBA8f777996C0C28fe9e6554D84cB30ca3e1881 — awstETH Wrapper
 - [smart_contract] https://etherscan.io/address/0xa1517cCe0bE75700A8838EA1cEE0dc383cd3A332 — Collateral Vault Factory
-- [smart_contract] https://etherscan.io/address/0xb001f039D76bA48E577A17c04b6940DB37aF8648 — Euler Oracle Router
 - [smart_contract] https://etherscan.io/address/0xb7a7Cf5EB16C124562857632F8f86Ed627e6cc35 — Aave V3 Leverage Operator
-- [smart_contract] https://etherscan.io/address/0xd07e1dd26f415fed3e8c490623a80ab55cf7bdbb — Euler Leverage Operator
 - [smart_contract] https://etherscan.io/address/0xef39D6493884C4C84D38a4bFF879Ce16CEdE702a — Twyne EVC
 - [smart_contract] https://immunefi.com/ — Primacy of Impact (primacy of impact)
 

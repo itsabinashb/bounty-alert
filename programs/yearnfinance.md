@@ -5,11 +5,11 @@
 - KYC required: no
 - Paused: no
 - Invite only: no
-- Program type: Smart Contract
-- PoC required for: smart_contract - high, smart_contract - critical
+- Program type: Smart Contract, Websites and Applications
+- PoC required for: smart_contract - high, smart_contract - critical, websites_and_applications - critical, websites_and_applications - high, smart_contract - medium
 - End date: (none)
 
-## Assets in scope (47)
+## Assets in scope (50)
 
 - [smart_contract] https://etherscan.io/address/0x0000000C90799449af8eE0B240Da639144a36C6A — yYB Locker
 - [smart_contract] https://etherscan.io/address/0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e#code — YFI Token
@@ -58,6 +58,9 @@
 - [smart_contract] https://etherscan.io/address/0xe28fCC9FB2998ba57754789F6666DAa8C815614D#code — Splitter Factory
 - [smart_contract] https://etherscan.io/address/0xf03a919a59f8381bE220511eCf788b15FB039e4C — stYFI Bonus Recipient
 - [smart_contract] https://yearn.fi/vaults/1/0x696d02Db93291651ED510704c9b286841d506987 — yvUSD
+- [websites_and_applications] https://yearn.fi — Yearn homepage
+- [websites_and_applications] https://yearn.fi/vaults — Yearn Vaults list
+- [websites_and_applications] https://yearn.fi/vaults/{chain}/{address} — Yearn Vault page
 
 ## Asset notes
 
@@ -86,7 +89,7 @@ In order to be considered for a reward, all bug reports must contain the followi
 
 - Description of suspected vulnerability
 - Steps to reproduce the issue
-- A valid POC showing the attack where the outcome has clear economic damage for any of the contracts listed in scope.
+- For a Smart Contract report, provide proof of clear economic damage to an in-scope contract. For a Website/App report, provide proof of a listed Website/App impact.
 - Your name and/or colleagues if you wish to be later recognized
 - (Optional) A patch and/or suggestions to resolve the vulnerability
 
@@ -112,7 +115,11 @@ __Deviations from the Standard__
 
 In the case of a counterfeiting or fund-stealing bug affecting Yearn, however, we might decide not to include those details with our reports to partners ahead of coordinated release, as long as we are sure that they are not vulnerable.
 
-## Impacts in scope (12)
+## Websites and Applications
+
+The Website/App scope covers the [Yearn homepage](https://yearn.fi/), the [Vaults page](https://yearn.fi/vaults), and each vault page at `https://yearn.fi/vaults/{chain}/{address}`, including the deposit, withdraw, and migrate actions on that page. A vault page flagged "not endorsed by Yearn" is out of scope. Other URLs, subdomains, APIs, email, DNS, registrar accounts, and third-party services are out of scope.
+
+## Impacts in scope (15)
 
 - [smart_contract] Critical: Any governance voting result manipulation
 - [smart_contract] Critical: Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield
@@ -126,16 +133,25 @@ In the case of a counterfeiting or fund-stealing bug affecting Yearn, however, w
 - [smart_contract] High: Theft of unclaimed yield
 - [smart_contract] Medium: Definite losses due to  Miner-extractable value (MEV) on user actions with external factors
 - [smart_contract] Medium: Temporary freezing of funds for at least for 2 days
+- [websites_and_applications] Critical: A defect on the Yearn homepage or Vaults page puts user funds at risk of theft or changes the transaction shown to the user, even when the contract works correctly.
+- [websites_and_applications] Critical: Direct theft of user funds
+- [websites_and_applications] High: A defect on the Yearn homepage or Vaults page has a credible path to a listed Critical impact, including stored cross-site scripting on a wallet-connected page.
 
 ## Impact notes
 
-(none)
+## Websites and Applications
+
+**Proof.** For a High or Critical report, identify the affected page and provide evidence you personally verified. For Critical, show the listed impact. For High, show a credible path to a listed Critical impact. A scanner alert or an unverified AI finding alone is insufficient.
+
+Use accounts and test data you control. Do not access other users’ data, move real funds, phish, disrupt services or test third-party infrastructure. If validation would cross a boundary, send the evidence already available through Immunefi.
 
 ## Rewards
 
 - [smart_contract] Critical: maxReward=$200,000, minReward=$20,000, rewardCalculationPercentage=0, rewardModel=range
 - [smart_contract] High: maxReward=$20,000, minReward=$5,000, rewardModel=range
 - [smart_contract] Medium: maxReward=$5,000, minReward=$1,000, rewardModel=range
+- [websites_and_applications] Critical: maxReward=$15,000, minReward=$5,000, otherImpactMaxReward=$0, rewardModel=range
+- [websites_and_applications] High: maxReward=$5,000, minReward=$1,500, rewardModel=range
 
 ## Reward notes
 
@@ -145,7 +161,11 @@ To determine the final reward amount, the likelihood to have a meaningful impact
 
 Payouts are handled by the __Yearn Finance__ team directly and are denominated in USD. Payouts can be made in USDC, DAI, YFI, or their Yearn Vault counterparts.
 
+Yearn may reward an out-of-scope report or a lower-severity report with a demonstrated impact on users. This discretion does not authorize testing outside the listed scope.
+
 ## Out of scope (program-specific)
+
+### Smart Contract
 
 - Best practice critiques
  - Any report on contracts not actively/directly supported by Yearn Finance. E.g.: Ironbank.
@@ -160,6 +180,14 @@ Payouts are handled by the __Yearn Finance__ team directly and are denominated i
     - https://arbiscan.io/address/0x66a1a27f4b22dcaa24e427dcffbf0cddd9d35e0f
     - https://optimistic.etherscan.io/address/0xD63aB09ac2048a7eCac92f0fFad5F104edD0E032
     - https://optimistic.etherscan.io/address/0xD3A93C794ee2798D8f7906493Cd3c2A835aa0074
+
+
+## Website
+
+- Vaults flagged "not endorsed by Yearn", with one exception: a report that a non-endorsed vault shows up without the warning or the acknowledgement is in scope.
+- Third-party services and their compromise: Enso, Relay, WalletConnect, Safe, RPC providers, jsDelivr, and the Kong/Envio hosting.
+- Rate limiting, volumetric DoS, and CDN or firewall bypass, unless it leads to a Critical or High impact.
+- Missing security headers without a working exploit.
 
 ## Out of scope and rules
 
