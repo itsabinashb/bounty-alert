@@ -89,7 +89,7 @@
 - [smart_contract] High: maxReward=$4,000, minReward=$2,000, rewardModel=range
 - [smart_contract] Medium: fixedReward=$2,000, rewardModel=fixed
 - [smart_contract] Low: fixedReward=$1,000, rewardModel=fixed
-- [websites_and_applications] Critical: maxReward=$5,000, minReward=$1,500, rewardModel=range
+- [websites_and_applications] Critical: maxReward=$5,000, minReward=$1,500, otherImpactMaxReward=$0, rewardModel=range
 - [websites_and_applications] High: fixedReward=$1,000, rewardModel=fixed
 
 ## Reward notes
