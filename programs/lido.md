@@ -6,10 +6,10 @@
 - Paused: no
 - Invite only: no
 - Program type: Smart Contract, Websites and Applications
-- PoC required for: websites_and_applications - critical, websites_and_applications - high, websites_and_applications - medium, websites_and_applications - low
+- PoC required for: websites_and_applications - critical, websites_and_applications - high, websites_and_applications - medium, websites_and_applications - low, smart_contract - critical, smart_contract - high, smart_contract - medium, smart_contract - low
 - End date: (none)
 
-## Assets in scope (29)
+## Assets in scope (30)
 
 - [smart_contract] https://docs.lido.fi/deployed-contracts
 - [smart_contract] https://github.com/lidofinance/aave-delivery-infrastructure
@@ -33,6 +33,7 @@
 - [websites_and_applications] http://dao.lido.fi/
 - [websites_and_applications] http://stvaults.lido.fi/
 - [websites_and_applications] https://blog.lido.fi — Auxiliary Services
+- [websites_and_applications] https://cm.lido.fi — Auxiliary Services
 - [websites_and_applications] https://csm.lido.fi
 - [websites_and_applications] https://docs.lido.fi — Auxiliary Services
 - [websites_and_applications] https://github.com/lidofinance/onchain-mon — Auxiliary Services
@@ -104,11 +105,11 @@ If the smart contract where the vulnerability exists can only be upgraded, only 
 - [smart_contract] Critical: maxReward=$2,000,000, minReward=$50,000, rewardCalculationPercentage=10, rewardModel=range
 - [smart_contract] High: maxReward=$250,000, minReward=$10,000, rewardModel=range
 - [smart_contract] Medium: maxReward=$50,000, minReward=$1,000, rewardModel=range
-- [smart_contract] Low: fixedReward=$1,000, rewardModel=fixed
+- [smart_contract] Low: maxReward=$1,000, minReward=$50, rewardModel=range
 - [websites_and_applications] Critical: maxReward=$100,000, minReward=$50,000, otherImpactMaxReward=$0, rewardModel=range
 - [websites_and_applications] High: maxReward=$50,000, minReward=$5,000, rewardModel=range
-- [websites_and_applications] Medium: maxReward=$5,000, minReward=$1,000, rewardModel=range
-- [websites_and_applications] Low: fixedReward=$500, rewardModel=fixed
+- [websites_and_applications] Medium: maxReward=$5,000, minReward=$500, rewardModel=range
+- [websites_and_applications] Low: maxReward=$500, minReward=$50, rewardModel=range
 
 ## Reward notes
 
@@ -139,7 +140,7 @@ All web and app bugs must come with a PoC in order to be accepted. All web and a
 
 **Low**
 
-- Reward: **1,000 USD**
+- Reward: **Maximum 1,000 USD**
 
 ---
 
@@ -155,11 +156,11 @@ All web and app bugs must come with a PoC in order to be accepted. All web and a
 
 #### Medium
 
-* Reward: **Minimum 1,000 USD**, **Maximum 5,000 USD**
+* Reward: **Minimum 500 USD**, **Maximum 5,000 USD**
 
 #### Low
 
-* Reward: **500 USD**
+* Reward: **Maximum 500 USD**
 
 ---
 
@@ -173,13 +174,12 @@ Payouts are handled by the __Lido__ contributors directly and are denominated in
 - Best practice critiques.
 - Only accept reports targeting deployed contracts, not latest contracts in repos.
 - Only accept reports associated with releases, not develop or feature branches.
-- All impact of an attack on Oracles or KAPI must be described in t
-erms of impact on protocol itself and classified accordingly.
-- All impact of an attack on re-entrancy must be described in terms of impact on protocol itself and classified accordingly.
-- Rewards on partner contracts are paid at contributors discretion.
-- For Auxiliary services only accept vulnerabilities leading to application takeover as "Execute arbitrary system commands"
-- Reports regarding domains not listed under the scope section are paid at contributors discretion.
 - Smart Contracts labeled or categorized as testnet are not in scope of this bug bounty program.
+- Reports on off-chain components listed under “Smart Contracts” (eg. Oracles or KAPI) must describe the impact on the protocol itself and use the corresponding impact classification.
+- Reports of re-entrancy attacks must be described in terms of impact on the protocol itself and classified accordingly.
+- Reports regarding domains not listed under the scope section are paid at contributors discretion.
+- For Auxiliary services only accept vulnerabilities leading to a full application takeover (eg. via"Execute arbitrary system commands")
+- Rewards on partner contracts are paid at contributors discretion.
 
 ## Out of scope and rules
 

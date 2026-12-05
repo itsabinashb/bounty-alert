@@ -9,13 +9,11 @@
 - PoC required for: smart_contract - critical, smart_contract - high
 - End date: (none)
 
-## Assets in scope (12)
+## Assets in scope (10)
 
-- [smart_contract] https://etherscan.io/address/0x0aF56aFBDDCb140323445BD7211Ba90E54e5FD1C — aPT22Oct2026 Wrapper
 - [smart_contract] https://etherscan.io/address/0x0acd3A3c8Ab6a5F7b5A594C88DFa28999dA858aC — Vault Manager
 - [smart_contract] https://etherscan.io/address/0x229fE10bC00bBE99Ac99703647D4f74F31605e91 — Aave V3 Deleverage Operator
 - [smart_contract] https://etherscan.io/address/0x75029a47f28550C93Ad5A3BbD2d9b5315204B561 — aWSTETH Intermediate Credit Vault
-- [smart_contract] https://etherscan.io/address/0x79CF33e623555E899d4EE122b9BfA0214fa5A4A1 — aPT22Oct2026 Intermediate Credit Vault
 - [smart_contract] https://etherscan.io/address/0x868a21426852A775395d4b90De23B3e3E662bd78 — Aave V3 Teleport Operator
 - [smart_contract] https://etherscan.io/address/0xB5Eb1d005e389Bef38161691E2083b4d86FF647a — Intermediate Vault Factory
 - [smart_contract] https://etherscan.io/address/0xFaBA8f777996C0C28fe9e6554D84cB30ca3e1881 — awstETH Wrapper
