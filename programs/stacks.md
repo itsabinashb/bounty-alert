@@ -55,8 +55,8 @@
 
 - [blockchain_dlt] Critical: maxReward=$250,000, minReward=$15,000, rewardCalculationPercentage=10, rewardModel=range
 - [blockchain_dlt] High: maxReward=$15,000, minReward=$5,000, rewardModel=range
-- [blockchain_dlt] Medium: maxReward=$5,000, minReward=$2,500, rewardModel=range
-- [blockchain_dlt] Low: maxReward=$2,500, minReward=$1,000, rewardModel=range
+- [blockchain_dlt] Medium: fixedReward=$2,500, rewardModel=fixed
+- [blockchain_dlt] Low: fixedReward=$1,000, rewardModel=fixed
 - [smart_contract] Critical: maxReward=$250,000, minReward=$15,000, rewardCalculationPercentage=10, rewardModel=range
 - [smart_contract] High: maxReward=$15,000, minReward=$5,000, rewardModel=range
 - [smart_contract] Medium: fixedReward=$2,500, rewardModel=fixed
@@ -72,9 +72,11 @@ For Blockchain/DLT reports, the denial-of-service (DoS) severity classification 
 
 ### Blast Radius
 
-- **B1 (Local or short-lived DoS)**: One miner or signer fails without preventing other honest participants from confirming proposals, or the disruption is resolved with a new bitcoin-anchored tenure won by a different miner.  
-- **B2 (Partial confirmation failure)**: The attack prevents some valid transactions or honest proposals from reaching the canonical chain while other transactions confirm and the chain progresses. The inclusion of the affected transactions or proposals is not restored after a different miner wins a new Bitcoin-anchored tenure.  
-- **B3 (Network shutdown)**: The attack prevents the network from confirming new valid transactions. The network’s ability to confirm transactions is not restored after a different miner wins a new Bitcoin-anchored tenure.
+- **B1 (Node-local or short-lived DoS)**: An attack against an individual node’s network interfaces that crashes, stalls, or exhausts that node is B1. This classification applies even if the attacker can repeat or simultaneously direct the attack against multiple nodes, including every reachable node in the network. B1 also includes disruptions that end when another miner wins a subsequent Bitcoin-anchored tenure.
+
+- **B2 (Partial confirmation failure)**: A failure in transaction processing, block processing, or consensus participation prevents a subset of otherwise valid transactions or honest proposals from being included, while others continue to confirm. The failure persists across a subsequent Bitcoin-anchored tenure won by another miner. Repeating a B1 attack against multiple nodes does not qualify as B2.
+
+- **B3 (Network shutdown)**: A failure in transaction processing, block processing, or consensus participation stops confirmation of new valid transactions network-wide. The failure persists across a subsequent Bitcoin-anchored tenure won by another miner. Repeating a B1 attack against multiple nodes does not qualify as B3.
 
 An issue with no material effect on a supported production service is Informational or out of scope.
 
@@ -95,6 +97,7 @@ An issue with no material effect on a supported production service is Informatio
 
 ### Notes on DoS Vectors Classification
 
+- **Distinguishing B1 from B2/B3**: Classification depends on how the failure arises, not simply how many nodes the attacker can target. For example, a transaction or block that propagates through normal network operation and causes miners or signers to crash, stall, or repeatedly retry the same failing work may qualify as B2 or B3, depending on the demonstrated effect on confirmations. The triggering transaction need not itself be valid. By contrast, causing comparable disruption by separately attacking each participant’s network interfaces remains B1, even if the report demonstrates an aggregate chain halt.
 - A coordinated restart is R2 when it clears the attack state and another incident requires a new attacker action, such as resubmitting the trigger or winning another sortition (meaning it has to rebuild the attack preconditions). A patch installed after confirmations resume is remediation and does not change that recovery grade.  
 - To demonstrate a partial confirmation failure (B2), a valid transaction or honest proposal that the attack is claimed to block must reach the canonical chain in a test without the attack and fail to reach it in an otherwise equivalent test with the attack. An unrelated valid transaction must continue to confirm while the attack is active, showing that the chain continues to progress.  
 - A network shutdown (B3) must be demonstrated across the independent production roles required to stop confirmations. A test node hosting both miner and signer roles represents one failure domain unless the supported production deployment uses the same topology. A malicious miner can always withhold blocks during its own tenure, so that behavior alone does not demonstrate a DoS vulnerability.  
