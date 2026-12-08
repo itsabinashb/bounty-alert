@@ -55,12 +55,10 @@ Any vulnerabilities mentioned in public audits that have not been fixed are inel
 
 Occasionally, the Graph Foundation may, but is not required to, make an exception and reward disclosure of an out-of-scope impact that would have a material negative impact on the brand or goodwill of The Graph.  Whether to make such an exception, as well as the size of the reward for such an exception, is in The Graph Foundation’s sole and final discretion.
 
-## Impacts in scope (4)
+## Impacts in scope (2)
 
-- [smart_contract] Critical: A bug that could cause significant (>$1M) User funds to be lost or stolen directly from protocol smart contracts (not including slashing)
-- [smart_contract] High: A bug that could cause network participants to be impersonated and unwanted actions being taken (eg., User funds being stolen directly from the protocol smart contracts)
-- [smart_contract] High: An economic attack other than a basic 51% governance attack that could cause significant (>$1M) User funds to be lost or stolen directly from the protocol smart contracts
-- [smart_contract] High: Private information being stolen
+- [smart_contract] Critical: Direct theft of user funds from the protocol smart contracts (not including slashing)
+- [smart_contract] High: A bug that could cause network participants to be impersonated and unwanted actions being taken
 
 ## Impact notes
 
@@ -77,9 +75,7 @@ Rewards are distributed according to the impact of the vulnerability based on th
 
 A report will receive a single classification based on the vulnerability disclosed in the report which would yield the highest reward to the hacker.
 
-Rewards for critical vulnerabilities are capped at 10% of the potential direct economic damage at the time the vulnerability is disclosed, primarily focusing on the USD value of Indexer, Delegator, or Curator assets in any impacted protocol smart contracts at the time of disclosure and the likelihood that such assets could be lost or stolen. The Graph Foundation may also in its discretion, but is not required to, take into consideration other potential economic harms such as potential damage to brand and goodwill. Indirect or speculative potential damage will not be considered.
-
-Final reward amount for a valid report classified as High in the sole discretion of The Graph Foundation. Though this bug bounty program considers the severity classification system, the primary baseline before further consideration is the Impacts in Scope and Assets in Scope tables, though that itself isn’t the final determinant.
+Critical rewards are 10% of the funds directly affected, with a minimum of USD 15,000 and a maximum of USD 50,000. Funds directly affected are the USD value of user funds the reported exploit could directly steal from the in-scope smart contracts at the time the report is submitted. High rewards range from USD 5,000 to USD 15,000, with the final amount in the sole discretion of The Graph Foundation, based on the severity of the impact, the privileges required to carry out the attack, and the number of users affected. The Graph Foundation may also in its discretion, but is not required to, take into consideration other potential economic harms such as potential damage to brand and goodwill. Indirect or speculative potential damage will not be considered. Though this bug bounty program considers the severity classification system, the primary baseline before further consideration is the Impacts in Scope and Assets in Scope tables, though that itself isn’t the final determinant.
 
 Additionally, all bug reports must come with log components, reproduction, and data about vulnerabilities to support learnings and bug fixes. This can be satisfied by providing relevant screenshots, docs, code, and steps to reproduce the issue.
 
@@ -102,7 +98,8 @@ Additionally, all of the following vulnerabilities and bug report types are cons
   - Attacks requiring access to victim’s machine
   - Attacks of third-party service providers, which could have a negative impact on The Graph i.e. misconfigurations on 3rd-party services like CloudFlare etc.
   - Best practice critiques
-  - Indexer port configurations not aligned with [best practices](https://thegraph.com/docs/en/network/indexing/#what-are-some-basic-security-precautions-an-indexer-should-take)
+  - Off-chain software, including Graph Node, Indexer Service and Indexer infrastructure or configuration
+  - Loss of funds through slashing
   - Attacks that have the potential to impact token price
   - Testnet assets
   - “Man in the middle” attacks
