@@ -9,21 +9,17 @@
 - PoC required for: smart_contract - critical, smart_contract - high, smart_contract - medium
 - End date: (none)
 
-## Assets in scope (57)
+## Assets in scope (45)
 
-- [smart_contract] https://bscscan.com/address/0x00d8697d73216278de8f97bbeae6ca90cf0a5cb0 — CerosYiledConverterStrategy
 - [smart_contract] https://bscscan.com/address/0x031a6F543449D5FBf9C3e77F907043f7BE7c1461 — BorrowListaDistributor(asUSDF)
 - [smart_contract] https://bscscan.com/address/0x03DB750d6212C6a0BCa9258E8cB7cf46dfD63067 — Gemjoin(SolvBTC.BBN)
 - [smart_contract] https://bscscan.com/address/0x0782b6d8c4551B9760e74c0545a9bCD90bdc41E5 — lisUSD
 - [smart_contract] https://bscscan.com/address/0x0AD764098FF68b100d0976a8BCF2294B67669cAa — Oracle(SolvBTC.BBN)
-- [smart_contract] https://bscscan.com/address/0x157c9a692ee99C39272856055957083a928cE299 — Gemjoin(BBTC)
 - [smart_contract] https://bscscan.com/address/0x1adB950d8bB3dA4bE104211D5AB038628e477fE6 — ListaStakeManger
 - [smart_contract] https://bscscan.com/address/0x2725d7336027773d7a958e10819a923dcd65aa57 — ERC20TokenProvider
-- [smart_contract] https://bscscan.com/address/0x2Ea16e082cA50eB6017BBFCB967CC7c6E2b8fB5A — Oracle(BBTC)
 - [smart_contract] https://bscscan.com/address/0x33f7A980a246f9B8FEA2254E3065576E127D4D5f — SlisBNBProvider
 - [smart_contract] https://bscscan.com/address/0x367384C54756a25340c63057D87eA22d47Fd5701 — BNBProvider (Lista WBNB Vault)
 - [smart_contract] https://bscscan.com/address/0x37DB1AE9B24055D1F9fE973Aea40B7EB2995D0Bf — LisUSDPoolSet
-- [smart_contract] https://bscscan.com/address/0x4192fF5f1feFCcBC446702117A48Ac25Fd1723B3 — clipCE(BBTC)
 - [smart_contract] https://bscscan.com/address/0x4b30fcAA7945fE9fDEFD2895aae539ba102Ed6F6 — clisBNB
 - [smart_contract] https://bscscan.com/address/0x501bE17CcA1d8a009753Da271D6714C18c1A35c9 — BNBProvider (MEV WBNB Vault)
 - [smart_contract] https://bscscan.com/address/0x53C7024411E5d12C0B17D412943C3Dd5939a2Fb1 — oracle(asUSDF)
@@ -33,22 +29,16 @@
 - [smart_contract] https://bscscan.com/address/0x665410ee5Ea96aa729589491bADC11E0FE163d29 — LendingRewardsDistributor
 - [smart_contract] https://bscscan.com/address/0x66dE07893Db7492B56bA88503B4cC99bAb1796F3 — EarnPool
 - [smart_contract] https://bscscan.com/address/0x68B9A9eA70f4391c016746BE240037E5d4f63807 — GemJoin(USD1)
-- [smart_contract] https://bscscan.com/address/0x6ae7073d801a74ee753f19323df320c8f5fe2dbc — bnbYieldConverterStrategy
-- [smart_contract] https://bscscan.com/address/0x6f28fec449dbd2056b76ac666350af8773e03873 — snBNBStrategy
 - [smart_contract] https://bscscan.com/address/0x837CB07f6B8a98731856092457524FF37b25E7B3 — ListaOFTAdapter
 - [smart_contract] https://bscscan.com/address/0x882475d622c687b079f149B69a15683FCbeCC6D9 — PublicLiquidator
 - [smart_contract] https://bscscan.com/address/0x8B35291ecF29fD36BA405A03C9832725f2E9e164 — gemJoin(USDF)
 - [smart_contract] https://bscscan.com/address/0x8F73b65B4caAf64FBA2aF91cC5D4a2A1318E5D8C — Moolah
 - [smart_contract] https://bscscan.com/address/0x982d1DB2D643Ff4f497D5A4F566A565376eCF70C — BorrowListaDistributor(cemBTC)
-- [smart_contract] https://bscscan.com/address/0x986b40c2618ff295a49ac442c5ec40febb26cc54#code — Master Vault
-- [smart_contract] https://bscscan.com/address/0x98cb81d921b8f5020983a46e96595471ad4e60be — stkBNBStrategy
-- [smart_contract] https://bscscan.com/address/0xA94AA72e033b39AD7CD448f38Bc1eda5B52f7079 — Gemjoin(solvBTC)
 - [smart_contract] https://bscscan.com/address/0xB0b84D294e0C75A6abe60171b70edEb2EFd14A1B — slisBNB
 - [smart_contract] https://bscscan.com/address/0xB1da312097C7CBf9b49ef9d29D21a0646d9A5aF4 — CollateralListaDistributor(mCake)
 - [smart_contract] https://bscscan.com/address/0xB53e69b662a2d10343f857eBa9e3b6158Acf632F — gemJoin(asUSDF)
 - [smart_contract] https://bscscan.com/address/0xD111f17Ff76015152DC5Dd59bEC74A70B590e72E — Oracle(USD1)
 - [smart_contract] https://bscscan.com/address/0xD60316C4FAB1fB2eb18Fc5B72eCf982aDb04e579 — CollateralListaDistributor(asUSDF)
-- [smart_contract] https://bscscan.com/address/0xDF5A8e190CF63D74a4Ec743253fA26D4C7539Be8 — Oracle(STONE)
 - [smart_contract] https://bscscan.com/address/0xE4153Eb04417bE05b8d6B2222E4Cdd8AE674ee76 — VeListaRevenueDistributor
 - [smart_contract] https://bscscan.com/address/0xE61f4386608578199471747E4654Ae450adEE39A — CollateralListaDistributor(cemBTC)
 - [smart_contract] https://bscscan.com/address/0xE786eC5b4838410C24e5C1c75633d7C59705d6be — CollateralListaDistributor(mwBETH)
@@ -58,14 +48,12 @@
 - [smart_contract] https://bscscan.com/address/0xa3BCE2dEf1823A551A407b14572C54D2aDB0Fd45 — BorrowListaDistributor(mCake)
 - [smart_contract] https://bscscan.com/address/0xa53A9a3e496F00bbe3f1247cac88Ea28C2b6B107 — oracle(USDF)
 - [smart_contract] https://bscscan.com/address/0xaa57F36DD5Ef2aC471863ec46277f976f272eC0c — PSM(USDT)
-- [smart_contract] https://bscscan.com/address/0xb7A753f3776282976c1f2b0bcB2fF0d13d48Af85 — Oracle(solvBTC)
 - [smart_contract] https://bscscan.com/address/0xda1E93d58CCCC9683f9Cb051cAEC5CF2F01B3253 — VeListaInterestRebater
 - [smart_contract] https://bscscan.com/address/0xdeB93441fAc0737321199E84a5F0420931A6562e — Clipper(USD1)
 - [smart_contract] https://bscscan.com/address/0xe7e8098a724CF4F2f1aCf67b06a17710a52011ac — clipper(asUSDF)
 - [smart_contract] https://bscscan.com/address/0xf2fA32498305E6595e3D54Dc41674d0FcA207026 — StakeLisUSDListaDistributor(USDT)
 - [smart_contract] https://bscscan.com/address/0xf3afD82A4071f272F403dC176916141f44E6c750 — ResilientOracle
 - [smart_contract] https://bscscan.com/address/0xf76D9cFD08dF91491680313B1A5b44307129CDa9 — VenusAdapter(USDT)
-- [smart_contract] https://bscscan.com/address/0xf920018fc69515102b915a543DFEfbC837c3F9e6 — clipCE(solvBTC)
 - [smart_contract] https://bscscan.com/address/0xfD31e1C5e5571f8E7FE318f80888C1e6da97819b — slisBNBProvider
 - [smart_contract] https://etherscan.io/address/0xf9B24C9364457Ea85792179D285855753549eBAa — ListaOFT(Ethereum)
 

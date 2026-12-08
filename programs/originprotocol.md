@@ -9,7 +9,7 @@
 - PoC required for: smart_contract - critical, smart_contract - high
 - End date: (none)
 
-## Assets in scope (70)
+## Assets in scope (64)
 
 - [smart_contract] https://arbiscan.io/address/0xD8724322f44E5c58D7A815F542036fb17DbbF839 — Bridged WOETH
 - [smart_contract] https://basescan.org/address/0x03578bC4b5fB0cC0cA7A6AD05b06407ae6324a82 — CCIP Adapter (Base)
@@ -31,8 +31,6 @@
 - [smart_contract] https://etherscan.io/address/0x01F30B7358Ba51f637d1aa05D9b4A60f76DAD680 — Lido ARM Zapper
 - [smart_contract] https://etherscan.io/address/0x03578bC4b5fB0cC0cA7A6AD05b06407ae6324a82 — CCIP Adapter (Ethereum)
 - [smart_contract] https://etherscan.io/address/0x0C9ac6D63B2b2A1b502E29eC47a53d0966Ea9465 — USDC ARM - PYUSD Adapter
-- [smart_contract] https://etherscan.io/address/0x0DC20109Ea012f050BeDA184844c1eD5ec6dA33A — Ethena ARM - AAVE Market
-- [smart_contract] https://etherscan.io/address/0x0DC20109Ea012f050BeDA184844c1eD5ec6dA33A#readProxyContract — Ethena ARM Aave Strategy
 - [smart_contract] https://etherscan.io/address/0x0F12256E27E658790C404C087C38ab4f34D53360 — Superbridge Adapter (Ethereum)
 - [smart_contract] https://etherscan.io/address/0x19B1Edb2caD902F103a20A30011f125DCe44F954 — USDC ARM CapManager
 - [smart_contract] https://etherscan.io/address/0x1D3Fbd4d129Ddd2372EA85c5Fa00b2682081c9EC — Origin Governance
@@ -54,12 +52,9 @@
 - [smart_contract] https://etherscan.io/address/0x90d588fc0eC3DB9c4b417dB4537fE08e063D2ae5 — SafeModule - OUSD AutoWithdrawal
 - [smart_contract] https://etherscan.io/address/0x9E3A7026E5767F2d7Ff5e83b0ed011005f45a170 — USDC ARM
 - [smart_contract] https://etherscan.io/address/0xAb98aC901B8A26636d9cf3Cf38d9aCdcD045788f — USDC ARM - USDG Adapter
-- [smart_contract] https://etherscan.io/address/0xB1b9cf49B16DECc1634AEa0675C3b976FfE2B4F4 — Ethena ARM Unstaker
 - [smart_contract] https://etherscan.io/address/0xB1d624fc40824683e2bFBEfd19eB208DbBE00866 — OUSD Morpho V2 CrossChain Master Strategy
 - [smart_contract] https://etherscan.io/address/0xB1d624fc40824683e2bFBEfd19eB208DbBE00866 — OUSD Strategy - Base CrossChain Master
 - [smart_contract] https://etherscan.io/address/0xB7CeFE4CB483Be80C2963D3D9Edb991e69ff39cf — Lido ARM - Morpho Market
-- [smart_contract] https://etherscan.io/address/0xCEDa2d856238aA0D12f6329de20B9115f07C366d — Ethena ARM
-- [smart_contract] https://etherscan.io/address/0xCEDa2d856238aA0D12f6329de20B9115f07C366d — Ethena ARM
 - [smart_contract] https://etherscan.io/address/0xD2af830E8CBdFed6CC11Bab697bB25496ed6FA62 — WOUSD Token
 - [smart_contract] https://etherscan.io/address/0xD400341aEfED0BC75176714cFdE82e8BDAA2D3b8 — OUSD CoW Harvester
 - [smart_contract] https://etherscan.io/address/0xD5F61bFd890169c28858039f6b6c9b517407C852 — WETH ARM - weETH Adapter
@@ -68,7 +63,6 @@
 - [smart_contract] https://etherscan.io/address/0xE0228DB13F8C4Eb00fD1e08e076b09eF5cD0EA1e — OUSD Strategy - HyperEVM CrossChain Master
 - [smart_contract] https://etherscan.io/address/0xE11EDbd5AE4Fa434Af7f8D7F03Da1742996e7Ab2 — WETH ARM Zapper
 - [smart_contract] https://etherscan.io/address/0xE28ca056A12134b6B872D1CbE04cd1A82fDfeA95 — WETH ARM - wstETH Adapter
-- [smart_contract] https://etherscan.io/address/0xE620aFB67223AE03C260112aE21A717Af94C90f0 — Ethena ARM - sUSDe Adapter
 - [smart_contract] https://etherscan.io/address/0xE75D77B1865Ae93c7eaa3040B038D7aA7BC02F70 — OUSD Vault
 - [smart_contract] https://etherscan.io/address/0xFa205c9a110a3e82Bd8d223CccCB15C5b9E6434e — WETH ARM - eETH Adapter
 - [smart_contract] https://etherscan.io/address/0xa03360b3f6d902F1b3334c0adBd5C6995d3513fe — wOETH Remote Strategy

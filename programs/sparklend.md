@@ -9,7 +9,7 @@
 - PoC required for: smart_contract - critical, smart_contract - high, websites_and_applications - critical, websites_and_applications - high, websites_and_applications - medium
 - End date: (none)
 
-## Assets in scope (350)
+## Assets in scope (355)
 
 - [smart_contract] https://arbiscan.io/address/0x01F45C14E8A56560b84a8CcB422ca75379224951#code — SPARK_ADMINISTERED_AGENT
 - [smart_contract] https://arbiscan.io/address/0x0260Cd3aC811928696f36c1ff085823c21B4D671#code — UNISWAP_V4_FACET
@@ -341,18 +341,23 @@
 - [smart_contract] https://www.oklink.com/xlayer/address/0x5612697F3F8c393A860ac0C9cf5b315c248cB0a0#code — SPARK_BEACON
 - [smart_contract] https://www.oklink.com/xlayer/address/0x5bCD2f30FA1Bf675d5d6E793DAD7DdD487D21865 — SPARK_SAVINGS_INTENTS
 - [smart_contract] https://www.oklink.com/xlayer/address/0x5d694339037c551D71825bf9B812D4350972369e#code — UNISWAP_V4_FACET
+- [smart_contract] https://www.oklink.com/xlayer/address/0x694504EBcabc62dDa57Ed0feC83a6195C55d94EC#code — SPUSDG_PAU_RATE_LIMITS
 - [smart_contract] https://www.oklink.com/xlayer/address/0x79b4055Eda153f739B5EA63C9B647c1a095059f5#code — SPUSDC_PAU_ADMINISTERED_AGENT
+- [smart_contract] https://www.oklink.com/xlayer/address/0x79fa5824C20a769639d5F80A0B16ad29fF226Dfc#code — SPARK_VAULT_V2_SPUSDG
 - [smart_contract] https://www.oklink.com/xlayer/address/0x7F7E2286983994c4403Cf2B86758cE0e7bA666a8 — ALM_RATE_LIMITS
 - [smart_contract] https://www.oklink.com/xlayer/address/0x83A914C361bB729EB6BEBC8C7bA993667A0E6Df8 — ALM_PROXY
 - [smart_contract] https://www.oklink.com/xlayer/address/0x8d19d306cA6075f74B26B150383379aedB0250f6#code — SPUSDC_PAU_CONTROLLER
 - [smart_contract] https://www.oklink.com/xlayer/address/0x936D542661734F2D9a96A75fF27B1BC1D2B5dfB5#code — LAYER_ZERO_FACET
 - [smart_contract] https://www.oklink.com/xlayer/address/0x9449ed367C60ea757544fd990B57e1C2D0Ec3A94 — ALM_PROXY_FREEZABLE
+- [smart_contract] https://www.oklink.com/xlayer/address/0x9531B24c0029ec1C87579e24c7f622028614AbFC#code — SPUSDG_PAU_ALM_PROXY
+- [smart_contract] https://www.oklink.com/xlayer/address/0xA72BD04B19c5Ea96a1A6ee9A8b1680604DcD251b#code — SPUSDG_PAU_CONTROLLER
 - [smart_contract] https://www.oklink.com/xlayer/address/0xBC3Ea763532aA0dec71449414b85ca66c6dD63e2#code — SPUSDC_PAU_RATE_LIMITS
 - [smart_contract] https://www.oklink.com/xlayer/address/0xCF5af6F53ceC74B791cb4182aC778ca9CD323510 — SPARK_EXECUTOR
 - [smart_contract] https://www.oklink.com/xlayer/address/0xF0830c3B800a36ff3F3E9229e0443CD5b7779e0D#code — TRANSFER_ASSET_FACET
 - [smart_contract] https://www.oklink.com/xlayer/address/0xaCae58f96C959A792FaeaEc72CA870c2E36B3C80#code — SPARK_DEFAULT_PAU_ASSEMBLER
 - [smart_contract] https://www.oklink.com/xlayer/address/0xc358c90D32375721Cb3924320Fdc2F8B694347Ca — SPARK_VAULT_V2_SPUSDT
 - [smart_contract] https://www.oklink.com/xlayer/address/0xc8C8930F28622D240fF380bC8b2224119b477249#code — AAVE_FACET
+- [smart_contract] https://www.oklink.com/xlayer/address/0xd568f50D2bd433dfEDf5A430B1b2F6077600eD53#code — SPUSDG_PAU_ACCESS_CONTROLS
 - [smart_contract] https://www.oklink.com/xlayer/address/0xdCe929A335C75a1676EF5957A4D7a3b928C48820 — SPARK_VAULT_V2_IMPL
 - [smart_contract] https://www.oklink.com/xlayer/address/0xe6D5d041Fc5e7fDD0A53C13e78a1cc7e4ffCb667#code — SPUSDC_PAU_ALM_PROXY
 - [smart_contract] https://www.oklink.com/xlayer/address/0xf90E63079D97a0A1f479b2b168457F420CAFf6ba#code — SPARK_VAULT_V2_SPUSDC

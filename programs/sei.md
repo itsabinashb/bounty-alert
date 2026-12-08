@@ -221,6 +221,6 @@ If an attack requires the attacker to be a block proposer (or equivalent privile
 
 (none)
 
-## Known issues (0)
+## Known issues (1)
 
-(none)
+- Dupe of 84763 (https://bugs.immunefi.com/magnus/826/projects/337/reports/84763)
