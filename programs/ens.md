@@ -301,9 +301,23 @@ For the avoidance of doubt, this limitation takes precedence over the Primacy of
 This limitation applies to web applications only. No smart contracts are deployed under these subdomains, and smart contracts remain in full scope wherever they are deployed.
 
 
-
 The HCA session key is a delegated signer with limited authority: a fixed expiry, a single resolver, and owner-signed limits on each gas refund. One token is authorized for funding the HCA from the owner's wallet and paying gas refunds. Registration payments can use any token accepted by the authorized registrar. Within that grant the session key acts for the owner by design. A browser compromise that extracts the session key therefore allows an attacker to act with that granted authority until the session expires, including spending the account's approved balance on the actions the grant permits and claiming gas refunds up to the owner signed ceilings. This is accepted design and is not eligible.
 In scope is any weakness that lets a session key act outside that grant: operating after expiry, accessing an unauthorized resolver or bypassing those token restrictions, claiming a refund above the owner signed ceilings, escalating to account owner authority, or producing a state change the grant does not cover.
+
+
+**Excluded Websites**
+
+The following websites are out of scope for all severities:
+
+- https://v2.nft.ens.domains
+- https://v2.nft-assets.ens.domains
+
+The following websites are temporary and are out of scope for all severities while they are online:
+
+- https://2026.ens.domains
+- https://resolved2026.ens.domains
+
+For the avoidance of doubt, these exclusions take precedence over the Primacy of Impact provision. They cover only the websites listed above. Impacts on in-scope assets, such as app.ens.domains or the ENS smart contracts, remain in scope, even if the attack starts from one of these websites.
 
 ## Out of scope and rules
 
