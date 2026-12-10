@@ -241,7 +241,7 @@ Critical bug reports are capped at 10% of economic damage, primarily considering
 
 Note: Any vulnerability that can be remediated by the Security Council is capped at a maximum severity level of High. High bug reports have a minimum reward of __USD 10 000__. Additionally, vulnerabilities in the Arbitrum Nova chain and its contracts are capped at a maximum severity level of High.
 
-Payouts are handled by the __Arbitrum Foundation__ team directly and are denominated in USD. However, payouts are done in __USDC__.
+Payouts are handled by the __Arbitrum Foundation__ team directly and are denominated in USD. However, payouts are done in __USDG__.
 
 ## Out of scope (program-specific)
 

@@ -37,7 +37,7 @@
 
 ## Impact notes
 
-All vaults deployed using `CollateralVaultFactory` are considered in scope
+All Aave V3 collateral vaults deployed using `CollateralVaultFactory` are considered in scope
 
 ## Rewards
 
