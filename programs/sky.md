@@ -9,7 +9,7 @@
 - PoC required for: websites_and_applications - critical, websites_and_applications - high, websites_and_applications - medium, smart_contract - low, smart_contract - medium, smart_contract - high, smart_contract - critical
 - End date: (none)
 
-## Assets in scope (258)
+## Assets in scope (263)
 
 - [smart_contract] https://github.com/dapphub/ds-weth/blob/master/src/weth9.sol — MCD_ETH
 - [smart_contract] https://github.com/sky-ecosystem/arbitrum-dai-bridge/blob/master/contracts/l1/L1CrossDomainEnabled.sol — L1 Cross Domain Enabled (Arbitrum DAI Bridge)
@@ -26,7 +26,10 @@
 - [smart_contract] https://github.com/sky-ecosystem/arbitrum-token-bridge/blob/master/src/L2TokenGateway.sol — Arbitrum L2 Token Gateway
 - [smart_contract] https://github.com/sky-ecosystem/chief/blob/master/src/Chief.sol — Chief
 - [smart_contract] https://github.com/sky-ecosystem/clipper-mom/blob/master/src/ClipperMom.sol — Clipper Mom
+- [smart_contract] https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/facets/swap-asset/SwapAssetFacet.sol — SWAP_ASSET_FACET
 - [smart_contract] https://github.com/sky-ecosystem/diamond-pau/blob/cbf71b2ac840ca9288eb867d3dd354e08089e1d7/src/PAUFactory.sol — L2_PAU_Factory
+- [smart_contract] https://github.com/sky-ecosystem/diamond-pau/blob/cbf71b2ac840ca9288eb867d3dd354e08089e1d7/src/facets/nfat-halo/NFATHaloFacet.sol — NFAT_HALO_FACET
+- [smart_contract] https://github.com/sky-ecosystem/diamond-pau/blob/cbf71b2ac840ca9288eb867d3dd354e08089e1d7/src/facets/nfat-prime/NFATPrimeFacet.sol — NFAT_PRIME_FACET
 - [smart_contract] https://github.com/sky-ecosystem/diamond-pau/blob/dev/src/Beacon.sol — PAU_BEACON
 - [smart_contract] https://github.com/sky-ecosystem/diamond-pau/blob/dev/src/PAUFactory.sol — PAU Factory
 - [smart_contract] https://github.com/sky-ecosystem/diamond-pau/blob/dev/src/facets/aave/AaveFacet.sol — AAVE_FACET
@@ -192,6 +195,7 @@
 - [smart_contract] https://github.com/sky-ecosystem/endgame-toolkit/blob/master/src/VestedRewardsDistribution.sol — Vested Rewards Distribution
 - [smart_contract] https://github.com/sky-ecosystem/endgame-toolkit/blob/master/src/synthetix/StakingRewards.sol — SKY Staking Rewards
 - [smart_contract] https://github.com/sky-ecosystem/ilk-registry/blob/master/src/IlkRegistry.sol — Ilk Registry
+- [smart_contract] https://github.com/sky-ecosystem/l2-multicall-spell/blob/dev/src/L2MulticallSpell.sol — L2_MULTICALL_SPELL
 - [smart_contract] https://github.com/sky-ecosystem/line-mom/blob/master/src/LineMom.sol — LineMom
 - [smart_contract] https://github.com/sky-ecosystem/lockstake/blob/master/src/LockstakeCappedOsmWrapper.sol — LockStake Capped OSM Wrapper
 - [smart_contract] https://github.com/sky-ecosystem/lockstake/blob/v2/src/LockstakeClipper.sol — Lockstake Clipper
@@ -202,6 +206,7 @@
 - [smart_contract] https://github.com/sky-ecosystem/median/blob/master/src/median.sol — Medians
 - [smart_contract] https://github.com/sky-ecosystem/mip21-toolkit/blob/master/src/oracles/RwaLiquidationOracle.sol — MIP21_Liquidation_Oracle
 - [smart_contract] https://github.com/sky-ecosystem/mkr-authority/blob/master/src/MkrAuthority.sol — MkrAuthority
+- [smart_contract] https://github.com/sky-ecosystem/nfat/blob/fa089fe0507fdc2c369562ae0d6ee262fb128a0e/src/NFATFacility.sol — TEST_NFAT_FACILITY
 - [smart_contract] https://github.com/sky-ecosystem/op-token-bridge/blob/master/src/Escrow.sol — Optimism Escrow
 - [smart_contract] https://github.com/sky-ecosystem/op-token-bridge/blob/master/src/L1GovernanceRelay.sol — Optimism L1 Governance Relay
 - [smart_contract] https://github.com/sky-ecosystem/op-token-bridge/blob/master/src/L1TokenBridge.sol — Optimism L1 Token Bridge

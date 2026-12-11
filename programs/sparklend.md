@@ -299,6 +299,7 @@
 - [smart_contract] https://optimistic.etherscan.io/address/0xE2868095814c2714039b3A9eBEE035B9E2c411E5 — SSR_RECEIVER
 - [smart_contract] https://optimistic.etherscan.io/address/0xe0F9978b907853F354d79188A3dEfbD41978af62 — PSM3
 - [smart_contract] https://optimistic.etherscan.io/address/0xe1e4953C93Da52b95eDD0ffd910565D3369aCd6b — SSR_BALANCER_RATE_PROVIDER
+- [smart_contract] https://optimistic.etherscan.io/address/0xf94473Bf6EF648638A7b1eEef354fE440721ef41 — SPARK_REWARDS
 - [smart_contract] https://robinhoodchain.blockscout.com/address/0x5c1fDE9d4C7f1BF4bc5dEAA2a7752e56232c68a0 — ALM_RATE_LIMITS
 - [smart_contract] https://robinhoodchain.blockscout.com/address/0x797c58C9779D46a437D8f57908D6d56371A55F02 — SPARK_VAULT_V2_IMPL
 - [smart_contract] https://robinhoodchain.blockscout.com/address/0x826AEaeee9233fA8Ba199518dd8621A5962b1D02 — SPARK_EXECUTOR
@@ -331,8 +332,8 @@
 - [smart_contract] https://worldscan.org/address/0x33a3aB524A43E69f30bFd9Ae97d1Ec679FF00B64#code — DSR_RECEIVER
 - [smart_contract] https://worldscan.org/address/0x779053E25267B591Dcfbb20b2397462aaaD6B776#code — DSR_AUTH_ORACLE
 - [smart_contract] https://worldscan.org/address/0xE206AEbca7B28e3E8d6787df00B010D4a77c32F3#code — DSR_BALANCER_RATE_PROVIDER
-- [smart_contract] https://www.oklink.com/xlayer/address/0x039bC8CAe7A5b2B981E5ED98B840C76c7FBacDAc#code — SPARK_ADMINISTERED_AGENT_FACTORY
-- [smart_contract] https://www.oklink.com/xlayer/address/0x0B33b8974eDe2985ac9E41931314337C01543fFE#code — SPARK_PAU_FACTORY
+- [smart_contract] https://www.oklink.com/xlayer/address/0x076A35b18C1BD7191c73681Bd3E3F0Ed014C47b4#code — SPARK_ADMINISTERED_AGENT_FACTORY
+- [smart_contract] https://www.oklink.com/xlayer/address/0x112E1284E89E4cA678Bdb13Bc22e33eaB45e194c#code — SPARK_PAU_FACTORY
 - [smart_contract] https://www.oklink.com/xlayer/address/0x30271Ae5d90B34f0f8BAA840AaE63a7DBF347e84#code — SPUSDC_PAU_ACCESS_CONTROLS
 - [smart_contract] https://www.oklink.com/xlayer/address/0x3a35fF0B4D6375f8F3692562d378C1e5Ed482053#code — SPARK_VAULT_FACET
 - [smart_contract] https://www.oklink.com/xlayer/address/0x3fC45da74c30644172620520F6bAf6783aec11F2#code — ERC4626_FACET
@@ -342,7 +343,7 @@
 - [smart_contract] https://www.oklink.com/xlayer/address/0x5bCD2f30FA1Bf675d5d6E793DAD7DdD487D21865 — SPARK_SAVINGS_INTENTS
 - [smart_contract] https://www.oklink.com/xlayer/address/0x5d694339037c551D71825bf9B812D4350972369e#code — UNISWAP_V4_FACET
 - [smart_contract] https://www.oklink.com/xlayer/address/0x694504EBcabc62dDa57Ed0feC83a6195C55d94EC#code — SPUSDG_PAU_RATE_LIMITS
-- [smart_contract] https://www.oklink.com/xlayer/address/0x79b4055Eda153f739B5EA63C9B647c1a095059f5#code — SPUSDC_PAU_ADMINISTERED_AGENT
+- [smart_contract] https://www.oklink.com/xlayer/address/0x79b4055Eda153f739B5EA63C9B647c1a095059f5#code — SPARK_ADMINISTERED_AGENT
 - [smart_contract] https://www.oklink.com/xlayer/address/0x79fa5824C20a769639d5F80A0B16ad29fF226Dfc#code — SPARK_VAULT_V2_SPUSDG
 - [smart_contract] https://www.oklink.com/xlayer/address/0x7F7E2286983994c4403Cf2B86758cE0e7bA666a8 — ALM_RATE_LIMITS
 - [smart_contract] https://www.oklink.com/xlayer/address/0x83A914C361bB729EB6BEBC8C7bA993667A0E6Df8 — ALM_PROXY
@@ -354,7 +355,6 @@
 - [smart_contract] https://www.oklink.com/xlayer/address/0xBC3Ea763532aA0dec71449414b85ca66c6dD63e2#code — SPUSDC_PAU_RATE_LIMITS
 - [smart_contract] https://www.oklink.com/xlayer/address/0xCF5af6F53ceC74B791cb4182aC778ca9CD323510 — SPARK_EXECUTOR
 - [smart_contract] https://www.oklink.com/xlayer/address/0xF0830c3B800a36ff3F3E9229e0443CD5b7779e0D#code — TRANSFER_ASSET_FACET
-- [smart_contract] https://www.oklink.com/xlayer/address/0xaCae58f96C959A792FaeaEc72CA870c2E36B3C80#code — SPARK_DEFAULT_PAU_ASSEMBLER
 - [smart_contract] https://www.oklink.com/xlayer/address/0xc358c90D32375721Cb3924320Fdc2F8B694347Ca — SPARK_VAULT_V2_SPUSDT
 - [smart_contract] https://www.oklink.com/xlayer/address/0xc8C8930F28622D240fF380bC8b2224119b477249#code — AAVE_FACET
 - [smart_contract] https://www.oklink.com/xlayer/address/0xd568f50D2bd433dfEDf5A430B1b2F6077600eD53#code — SPUSDG_PAU_ACCESS_CONTROLS

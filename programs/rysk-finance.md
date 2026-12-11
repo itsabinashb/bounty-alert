@@ -2,7 +2,7 @@
 
 - Page: https://immunefi.com/bug-bounty/rysk-finance/scope/
 - Max bounty: $150,000
-- KYC required: yes
+- KYC required: no
 - Paused: no
 - Invite only: no
 - Program type: Smart Contract
