@@ -9,8 +9,9 @@
 - PoC required for: smart_contract - critical, smart_contract - high, smart_contract - medium, smart_contract - low
 - End date: (none)
 
-## Assets in scope (4)
+## Assets in scope (5)
 
+- [smart_contract] https://github.com/Metricxyz/authority-contracts — Smart Contract - Authority contracts and authorized contract helpers for Metric OMM
 - [smart_contract] https://github.com/Metricxyz/oracle-contracts — Oracle and Price Provider Contracts
 - [smart_contract] https://github.com/Metricxyz/periphery-contracts — Periphery Contracts that facilitate the protocol
 - [smart_contract] https://github.com/Metricxyz/pool-contracts — Pool Contracts
