@@ -9,7 +9,7 @@
 - PoC required for: smart_contract - critical, smart_contract - high, smart_contract - medium, smart_contract - low, websites_and_applications - critical, websites_and_applications - high, websites_and_applications - medium, websites_and_applications - low
 - End date: (none)
 
-## Assets in scope (25)
+## Assets in scope (26)
 
 - [smart_contract] https://github.com/smartcontractkit/ccip-owner-contracts/tree/main — CCIP Owner
 - [smart_contract] https://github.com/smartcontractkit/chainlink-aptos/tree/develop/contracts — Aptos
@@ -28,6 +28,7 @@
 - [websites_and_applications] https://github.com/smartcontractkit/chainlink-aptos/tree/develop/relayer — Aptos Offchain Relayer
 - [websites_and_applications] https://github.com/smartcontractkit/chainlink-ccip/tree/main/commit — CCIP OCR Commit Plugin
 - [websites_and_applications] https://github.com/smartcontractkit/chainlink-ccip/tree/main/execute — CCIP OCR Execute Plugin
+- [websites_and_applications] https://github.com/smartcontractkit/chainlink-ccv — CCIP CCV
 - [websites_and_applications] https://github.com/smartcontractkit/chainlink-common/tree/main/keystore — Common Keystore
 - [websites_and_applications] https://github.com/smartcontractkit/chainlink-solana/tree/develop/pkg/solana — Solana Offchain
 - [websites_and_applications] https://github.com/smartcontractkit/chainlink-sui/tree/main/relayer — Sui Offchain Relayer

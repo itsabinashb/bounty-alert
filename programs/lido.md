@@ -196,6 +196,8 @@ Any testing with pricing oracles or third-party smart contracts
 Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet
 Any other actions prohibited by the Immunefi Rules - https://immunefi.com/rules/
 
-## Known issues (1)
+## Known issues (3)
 
+- A voluntary stVault disconnection requires full payment of Lido fees through the last oracle report applied to the vault. Lido does not charge fees for the reporting period in which the disconnection completes. (https://github.com/lidofinance/core/issues/1953#issuecomment-5477564932)
+- The Triggerable Withdrawals Gateway counts each accepted exit request against a shared quota. A later request for the same validator consumes another unit. When the quota runs out, other execution-layer exit requests must wait until capacity becomes available. (https://github.com/lidofinance/lido-improvement-proposals/blob/31e557599413804f582804d6a46ceaca029c1c22/LIPS/lip-30.md#62-spam-attack-on-tw-limits-trying-to-censorship-usefull-twr)
 - When someone creates a motion, its snapshot block is set to the current block.number. While, theoretically, it's totally correct and reasonable, there is a possibility to take a flashloan of the Lido governance token (LDO) and object the motion multiple times from different accounts until the objection threshold is reached. (https://github.com/lidofinance/easy-track/issues/26)
