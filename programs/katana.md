@@ -76,12 +76,12 @@ For critical smart contract bugs, the reward amount is 10% of the funds directly
 __Repeatable Attack Limitations__
 
 - If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attack will be considered for a reward. 
-- The amount of funds at risk will be calculated with the impact of the first attack being at **100%** and then a reduction of **25%** from the amount of the first attack for every **[300 blocks]** the attack needs for subsequent attacks from the first attack, rounded down. 
+- The amount of funds at risk will be calculated with the impact of the first attack being at **100%** and then a reduction of **50%** from the amount of the first attack for every **2 hours** the attack needs for subsequent attacks from the first attack, rounded down. 
 
 __Reward Calculation for High Level Reports__
 
 High vulnerabilities concerning theft/permanent freezing of unclaimed yield/royalties are rewarded within a range of **USD 3 000 to USD 15 000** with the reward calculated based on **100%** of the funds at risk, though capped at the maximum high reward
-In the event of temporary freezing, the reward doubles from the full frozen value for every additional 24h that the funds are temporarily frozen, up until a max cap of the high reward. 
+In the event of temporary freezing, 10% of frozen funds for the first 24 hours, doubling every additional 24 hours up to the high maximum; freezes below $1,000 or 24 hours are out of scope.
 
 __Reward Payment Terms__
 

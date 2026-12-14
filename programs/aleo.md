@@ -9,9 +9,8 @@
 - PoC required for: blockchain_dlt - critical, blockchain_dlt - high
 - End date: (none)
 
-## Assets in scope (3)
+## Assets in scope (2)
 
-- [blockchain_dlt] https://github.com/aleo-labs-protocol/leo — Leo compiler
 - [blockchain_dlt] https://github.com/aleo-labs-protocol/snarkOS — snarkOS
 - [blockchain_dlt] https://github.com/aleo-labs-protocol/snarkVM — snarkVM
 
