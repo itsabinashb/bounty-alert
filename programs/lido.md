@@ -9,7 +9,7 @@
 - PoC required for: websites_and_applications - critical, websites_and_applications - high, websites_and_applications - medium, websites_and_applications - low, smart_contract - critical, smart_contract - high, smart_contract - medium, smart_contract - low
 - End date: (none)
 
-## Assets in scope (30)
+## Assets in scope (31)
 
 - [smart_contract] https://docs.lido.fi/deployed-contracts
 - [smart_contract] https://github.com/lidofinance/aave-delivery-infrastructure
@@ -30,6 +30,7 @@
 - [smart_contract] https://github.com/lidofinance/oz-merkle-tree
 - [smart_contract] https://github.com/lidofinance/stonks
 - [smart_contract] https://github.com/lidofinance/validator-ejector
+- [smart_contract] https://github.com/lidofinance/vaults-wrapper
 - [websites_and_applications] http://dao.lido.fi/
 - [websites_and_applications] http://stvaults.lido.fi/
 - [websites_and_applications] https://blog.lido.fi — Auxiliary Services
@@ -173,6 +174,7 @@ Payouts are handled by the __Lido__ contributors directly and are denominated in
 
 - Best practice critiques.
 - Only accept reports targeting deployed contracts, not latest contracts in repos.
+- Third-party forks, deployments (including instances created through factories), and DeFi strategies are out of scope unless explicitly included.
 - Only accept reports associated with releases, not develop or feature branches.
 - Smart Contracts labeled or categorized as testnet are not in scope of this bug bounty program.
 - Reports on off-chain components listed under “Smart Contracts” (eg. Oracles or KAPI) must describe the impact on the protocol itself and use the corresponding impact classification.

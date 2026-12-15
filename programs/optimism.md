@@ -5,7 +5,7 @@
 - KYC required: yes
 - Paused: no
 - Invite only: no
-- Program type: Smart Contract, Blockchain/DLT, Websites and Applications
+- Program type: Smart Contract, Websites and Applications, Blockchain/DLT
 - PoC required for: smart_contract - critical, smart_contract - high, smart_contract - medium, blockchain_dlt - high, blockchain_dlt - critical, websites_and_applications - critical
 - End date: (none)
 
@@ -165,7 +165,9 @@ __Blockchain / DLT__:
 
 __Smart Contracts__:
 - Vulnerabilities in the implementation of ‘custom token bridges’ which are written by third parties for bridging tokens to their network
-- Bugs in op-challenger or other off-chain components that result in "Incorrectly resolved dispute game, detected by op-dispute-mon".
+- Bugs in op-challenger or other off-chain components that result in either of these, when op-dispute-mon detects it:
+  - An incorrectly resolved dispute game.
+  - The loss of an op-challenger's bond in a correctly resolved game, detected before the bond can be withdrawn.
 - Proof of whale based attacks on Fault Proofs.
 - There appears to be an obvious bug which would allow an attacker to withdraw a fake ERC20 token from L2 in exchange for a real ERC20 (such as WBTC) token on L1. There is no check in the L2StandardBridge, however the withdrawal is prevented from finalizing by a check in the L1StandardBridge. Naturally if you do find a way to circumvent our protections, then we would reward you.
 - A bug in ResolvedDelegateProxy.sol which could result in a storage slot key collision overwriting the address of the implementation. This bug is dependent on the layout of the implementation contract, and Optimism is not affected.
