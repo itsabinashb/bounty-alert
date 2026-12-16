@@ -1,4 +1,4 @@
-# Orca
+# Formation (Orca)
 
 - Page: https://immunefi.com/bug-bounty/orca/scope/
 - Max bounty: $500,000

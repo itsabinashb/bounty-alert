@@ -415,7 +415,7 @@ Payouts are handled by the __GMX__ team directly and are denominated in USD. How
 
 (none)
 
-## Known issues (6)
+## Known issues (7)
 
 - ADL price wipe & swap lifting the trader PnL cap
 Is fixed in the release_2.2.1 branch
@@ -429,6 +429,7 @@ Check these commits:
 See attached script for monitoring
 
 This is example top up tx: https://arbiscan.io/tx/0xdbcc0b811223fed5063e1da2bc6373a9e019d005ffcf957beaca99b751543e0a (https://github.com/gmx-io/gmx-synthetics/blob/updates/scripts/checkInsufficientFundingFeeForActivePositions.ts)
+- Editing the size of a TP/SL order that stores a collateral withdrawal (for example, one created with Keep leverage) changes only the size, because updateOrder cannot change initialCollateralDeltaAmount. The order keeps the withdrawal sized for the original close, which can leave the remaining position at a higher leverage than expected, and the Order Editor did not show this. (https://github.com/gmx-io/gmx-interface/commit/ee8d7de55f81466b9323ef9f8295ca0b1847a853)
 - Not a permanent DoS rather expected behaviour.
 Governance can topup contract either manually or use syncFeeGmxTrackerBalance function in the VesterCap contract
 
