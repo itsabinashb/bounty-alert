@@ -18,21 +18,14 @@
 
 However, only those in the Assets in Scope table are considered as in-scope of the bug bounty program.
 
-## Impacts in scope (25)
+## Impacts in scope (18)
 
-- [smart_contract] Critical: Any governance voting result manipulation
 - [smart_contract] Critical: Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield
-- [smart_contract] Critical: Miner-extractable value (MEV)
 - [smart_contract] Critical: Permanent freezing of funds
-- [smart_contract] Critical: Protocol insolvency
 - [smart_contract] High: Permanent freezing of unclaimed yield
 - [smart_contract] High: Temporary freezing of funds
 - [smart_contract] High: Theft of unclaimed yield
-- [smart_contract] Medium: Block stuffing for profit
-- [smart_contract] Medium: Griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)
-- [smart_contract] Medium: Smart contract unable to operate due to lack of token funds
-- [smart_contract] Medium: Theft of gas
-- [smart_contract] Medium: Unbounded gas consumption
+- [smart_contract] Medium: Griefing, excluding gas griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)
 - [websites_and_applications] Critical: Ability to execute system commands
 - [websites_and_applications] Critical: Bypassing Authentication
 - [websites_and_applications] Critical: Direct theft of user funds
@@ -53,8 +46,8 @@ However, only those in the Assets in Scope table are considered as in-scope of t
 ## Rewards
 
 - [smart_contract] Critical: maxReward=$350,000, rewardCalculationPercentage=10, rewardModel=up_to
-- [smart_contract] High: fixedReward=$30,000, rewardModel=fixed
-- [smart_contract] Medium: fixedReward=$10,000, rewardModel=fixed
+- [smart_contract] High: maxReward=$30,000, minReward=$10,000, rewardModel=range
+- [smart_contract] Medium: maxReward=$10,000, minReward=$2,000, rewardModel=range
 - [websites_and_applications] Critical: fixedReward=$20,000, otherImpactMaxReward=$0, rewardModel=fixed
 
 ## Reward notes
@@ -67,16 +60,18 @@ Critical smart contract vulnerabilities are capped at 10% of economic damage, pr
 
 All vulnerabilities marked in the [security reviews](https://github.com/DecenterApps/defisaver-v3-contracts/tree/main/audits) are not eligible for a reward.
 
-Payouts are handled by the __Defi Saver__ team directly and are denominated in USD. However, payouts are done in __DAI and USDC__, with the choice of the ratio at the discretion of the team.
+Payouts are handled by the __Defi Saver__ team directly and are denominated in USD (USDC).
 
 ## Out of scope (program-specific)
 
+- Attacks that requires a malicious bot
+- Attacks that require users to click on external links (phishing)
 - Lack of SSL/TLS best practices
- - DDoS vulnerabilities
- - Attacks requiring privileged access from within the organization
- - Feature requests
- - Best practice critiques
- - Customer support pop-up (aka Helpcrunch integration)
+- DDoS vulnerabilities
+- Attacks requiring privileged access from within the organization
+- Feature requests
+- Best practice critiques
+- Customer support pop-up (aka Helpcrunch integration)
 
 ## Out of scope and rules
 

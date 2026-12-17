@@ -76,7 +76,7 @@
 
 ## Reward notes
 
-Critical and High impacts that put funds at risk pay 10% of the funds directly affected, within the range of their severity. The funds directly affected are the funds that can leave the listed contracts before the WithdrawalOutbox throttle and a guardian pause stop them, counting 6 hours from the first malicious transaction to the pause. For freezing impacts, the funds affected are the funds frozen. An attack that Derive's automatic invariant pause would stop before any funds leave is still paid as a Critical, at the Critical minimum (USD 20,000). For a state transition the VerifiableApp should have rejected, the funds affected are those the accepted state transition would let the attacker move or freeze on mainnet when the report is submitted. Rewards are paid in USDC on Ethereum. Where the generic reward calculation shown above differs, this section applies.
+Critical and High impacts that put funds at risk pay 10% of the funds directly affected, within the range of their severity. The funds directly affected are the funds that can leave the listed contracts before the WithdrawalOutbox throttle and a guardian pause stop them, counting 6 hours from the first malicious transaction to the pause. For freezing impacts, the funds affected are the funds frozen. An attack that Derive's automatic invariant pause would stop before any funds leave is still paid as a Critical, at the Critical minimum (USD 20,000). For a state transition the VerifiableApp should have rejected, the funds affected are those the accepted state transition would let the attacker move or freeze on mainnet when the report is submitted. Funds are counted at the date and time the report is submitted. For repeatable attacks, the first attack counts in full, and each repeat within 24 hours of the previous one counts with a 50% reduction (the second at 50%, the third at 25%, and so on), within the 6 hours above. Rewards are paid in USDC on Ethereum. Where the generic reward calculation shown above differs, this section applies. This program follows the Primacy of Rules: it runs strictly under the terms on this page.
 
 ## Out of scope (program-specific)
 
@@ -89,6 +89,7 @@ Critical and High impacts that put funds at risk pay 10% of the funds directly a
 - Price moves: reports that rely on price moves must use moves that live markets can produce, shown on a fork of the production system with the deployed feeds. Instantaneous moves of many times the price, or unlimited leverage that the margin rules don't allow, are out of scope.
 - Any denial-of-service (DoS or DDoS) attack on testnet or its infrastructure: transaction, order or action flooding, spam, or load on the sequencer, prover, RPCs or APIs.
 - Any testing on mainnet. Participants found testing against mainnet will be disqualified from the program.
+- Known issues: a bug Derive already knew about or had fixed before the report was submitted, including a fix not yet deployed, when Derive shows dated evidence of it.
 
 __Expected behaviour__
 
