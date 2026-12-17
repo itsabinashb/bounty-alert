@@ -120,9 +120,13 @@ Impacts that require a chain-level or network-level event outside Paxos Labs' co
 
 Impacts caused by a user's own error are out of scope, such as sending funds to an incorrect recipient or destination address, using a smart contract wallet the user does not control on the destination chain, sending tokens directly to a contract outside its intended flows, or setting slippage or minimum-output parameters that do not protect the user. A vulnerability that makes the in-scope contracts ignore or miscalculate a parameter the user supplied remains in scope.
 
-**10. Compliance Error**
+**10. Compliance screening**
 
-Impacts around compliance such as freezing / user screening is out of scope.
+The freeze list is enforced on PAXGy vault shares: a frozen address cannot transfer shares or submit a withdrawal order. The WithdrawQueue does no compliance screening of its own, by design. Impacts that depend on an address being frozen or screened after it submitted a withdrawal order are out of scope, including transfers of the order receipt, cancellations, and refunds to the receiver chosen at submission. A way for a frozen address to transfer PAXGy shares or to submit a withdrawal order remains in scope.
+
+**11. Exchange rate timing**
+
+The PAXGy exchange rate is set from a NAV calculated off-chain and stored on-chain by the Accountant. Between two updates the on-chain rate lags accrued yield, and deposits and withdrawals use the last stored rate. Each update is subject to lower and upper bounds and a minimum update delay; an update outside these bounds pauses the Accountant instead of applying the rate. Impacts that consist of the yield a deposit or withdrawal gains or loses because it falls between two updates are out of scope. A way to set the stored rate outside these bounds, or to update it without the updater role, remains in scope.
 
 ## Out of scope and rules
 
