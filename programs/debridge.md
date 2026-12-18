@@ -2,7 +2,7 @@
 
 - Page: https://immunefi.com/bug-bounty/debridge/scope/
 - Max bounty: $200,000
-- KYC required: no
+- KYC required: yes
 - Paused: no
 - Invite only: no
 - Program type: Smart Contract
@@ -144,16 +144,28 @@ Critical
 High
   - Up to 5% of the loss of TVL or an unauthorized minting of deAssets in an amount that leads to substantial loss of the peg of the wrapped asset (Total supply of deAsset is on up to 5% exceeds the amount of underlying collateral locked)
 
+Scope rules:
+
+  - Only the contracts listed as assets are in scope. Each listed proxy includes the implementation contract it currently points to. Only the code deployed at the listed addresses is in scope. Code in the repository that is not deployed, or that differs from the deployed version, is out of scope.
+  - The selected asset must be the listed contract that contains the root cause. Reports whose root cause is in an unlisted contract are out of scope, even if they name a listed address.
+  - Reports on deBridge contracts that are not listed as assets are out of scope and are not eligible for the reward table. The team will still review them. The team may offer a discretionary goodwill payment for the first valid report of an unknown issue that leads to a fix. Goodwill is not guaranteed and is subject to the payment terms below.
+  - A proof of concept must start from a state that the deployed protocol actually reach. Reports that depend on an input or state that no real flow can produce are out of scope. An example is a set of validator signatures that the production signing flow does not issue. A missing check is in scope only if the report shows a reachable path to it.
+
 The following vulnerabilities/problems are not eligible for a reward:
 
-  - Default bridging functionality doesn’t support non-standard assets (e.g. rebase assets, assets with elastic supply or tokens with fees during transfer) 
-  - If a user sets an incorrect receiver or fallback address he won’t be able to claim his transfer in the destination chain and funds might be locked forever
-  - If user passes ​​REVERT_IF_EXTERNAL_FAIL flag and specifies "data" and "receiver address" params that will lead to tx being constantly reverted
-  - Framework used by the deBridge node exploitation of which requires knowledge of IP address unless information about IP address was obtained during the attack
-  - Problem with the callProxy smart contract when gas limit specified by claimer is not enough for the proper execution of the externalCall that leads to externalCall being reverted even though transaction itself is completed
-  - Problem with the callProxy contract where the `_destination` was not set correctly and cannot execute code
+  - Default bridging functionality doesn't support non-standard assets. Examples are rebase assets, assets with elastic supply, tokens with transfer fees, tokens with transfer hooks (ERC777, ERC1820) and tokens that reject a zero-value `approve`
+  - A user sets an incorrect receiver or fallback address. The user then cannot claim the transfer on the destination chain, and the funds might be locked forever
+  - A user passes the REVERT_IF_EXTERNAL_FAIL flag with "data" and "receiver address" params that make the transaction revert every time
+  - Issues in the framework used by the deBridge node whose exploitation needs the node's IP address, unless the attack itself reveals the IP address
+  - The gas limit specified by the claimer is too low for the externalCall in the callProxy contract. The externalCall reverts, but the transaction itself completes
+  - The `_destination` of a callProxy call was not set correctly and cannot execute code. On Ethereum, BNB Chain, Polygon, Arbitrum and Avalanche the deployed callProxy is version 4.2.3, which does not include the `isContract` check added in version 4.2.4
+  - Leftover balances or token allowances in the callProxy contract. CallProxy is a shared execution contract. It settles only the asset bridged for the current claim. It does not isolate, sweep or return other assets or allowances that a user's external call creates, including through `MULTI_SEND`. It is expected to hold no balance between claims
+  - Fallback recovery with `SEND_HASHED_DATA`. If the original call data is lost, the fallback address can claim with the data hash. This recovery is best effort, and the REVERT_IF_EXTERNAL_FAIL and gas limit exclusions above apply to it
+  - The amount-based confirmation tier (`getAmountThreshold`, `excessConfirmations`, `confirmationThreshold`). It is not active in production, and every claim requires `minConfirmations` validator signatures
+  - Replay of `deployNewAsset` signatures. Validators sign deploy data only after the asset is registered on its native chain. The deploy id omits the chain id on purpose, so that one authorization deploys the asset on every non-native chain
+  - `FeeProxy`. It is in the repository but is not deployed. Protocol fees are collected by `SimpleFeeProxy`
 
-Payouts are handled by the __deBridge__ team directly and are denominated in USD. However, payouts are done in __USDT and USDC__, with the choice of the ratio at the discretion of the team.
+Payouts are handled by the __deBridge__ team directly and are denominated in USD. However, payouts are done in __USDT and USDC__, with the choice of the ratio at the discretion of the team. Before any payment, including goodwill, the reporter must complete KYC and sign deBridge's NDA.
 
 ## Out of scope (program-specific)
 
