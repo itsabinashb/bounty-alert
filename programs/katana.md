@@ -9,7 +9,7 @@
 - PoC required for: smart_contract - critical, smart_contract - high, smart_contract - medium
 - End date: (none)
 
-## Assets in scope (38)
+## Assets in scope (36)
 
 - [smart_contract] https://basescan.org/address/0xD5390300c5DB71F80d46f0fA9983Fc72D4d1e3da — KAT OFT
 - [smart_contract] https://etherscan.io/address/0x100d3ca4f97776a40a7d93db4abf0fea34230666 — Aggchain FEP
@@ -19,9 +19,7 @@
 - [smart_contract] https://etherscan.io/address/0x417d01B64Ea30C4E163873f3a1f77b727c689e02 — Vault Bridge MigrationManager
 - [smart_contract] https://etherscan.io/address/0x53E82ABbb12638F09d9e624578ccB666217a765e — vbUSDC
 - [smart_contract] https://etherscan.io/address/0x6d4f9f9f8f0155509ecd6Ac6c544fF27999845CC — vbUSDT
-- [smart_contract] https://etherscan.io/address/0x7b6Dd022E7ed1daBCf0c3537f710eb5C8f2566E9 — vbUSDT OVault Composer
 - [smart_contract] https://etherscan.io/address/0x839dC0cFF5e263F56C9810560adF8Ea40E95Ab82 — vbUSDT LayerZero Share OFT Adapter
-- [smart_contract] https://etherscan.io/address/0x8A35897fda9E024d2aC20a937193e099679eC477 — vbUSDC OVault Composer
 - [smart_contract] https://etherscan.io/address/0x8F051Ca72a3440d83B18E71C3E59676203aB8f91 — KAT OFT
 - [smart_contract] https://etherscan.io/address/0x8F45F7ACD4b9FC0B446902790F304d444dfF949b — vbETH LayerZero Share OFT Adapter
 - [smart_contract] https://etherscan.io/address/0x8d09C41229F07AD098ffB5faD239Dd87D2c131D4 — vbWBTC LayerZero Share OFT Adapter
