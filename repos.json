@@ -208,7 +208,7 @@
  "metricxyz/pool-contracts@main": "ddf8ae0cdb2ad0041c3ff3aebc200cf488d5b0d3",
  "money-on-chain/stable-protocol-core-v2@master": "d770477080daa2cf76c84b8825138974cde07878",
  "mtpelerin/bridge-v2@master": "1126cfca433dcd92882795e8c44d0995776e03f4",
- "nethermindeth/nethermind@master": "4211644b74e62b1c8b290630bbd84bbc6900cf7d",
+ "nethermindeth/nethermind@master": "f1bcabb50ab5afed9e9855619cbf4da0c6687054",
  "nexusmutual/smart-contracts@master": "40dd7d23180a9cc1e42532db44e72817f7a6daac",
  "nexusmutual/smart-contracts@release-candidate": "40dd7d23180a9cc1e42532db44e72817f7a6daac",
  "offchainlabs/fund-distribution-contracts@main": "dcf29873dfd2cc9f9e6f0d2941f0196020fb658e",
