@@ -9,85 +9,84 @@
 - PoC required for: smart_contract - critical, smart_contract - high, smart_contract - medium
 - End date: (none)
 
-## Assets in scope (77)
+## Assets in scope (76)
 
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/RocketBase.sol — Base settings / modifiers for each contract in Rocket Pool
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/RocketStorage.sol — The primary persistent storage for Rocket Pool
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/RocketVault.sol — The RocketVault contract must not be upgraded
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/auction/RocketAuctionManager.sol — Facilitates RPL liquidation auctions
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/RocketDAOProposal.sol — A DAO proposal
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrusted.sol — The Trusted Node DAO
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrustedActions.sol — The Trusted Node DAO Actions
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrustedProposals.sol — The Trusted Node DAO Proposals
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrustedUpgrade.sol — Handles network contract upgrades
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettings.sol — Trusted node settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMembers.sol — The Trusted Node DAO Members
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMinipool.sol — The Trusted Node DAO Minipool settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsProposals.sol — The Trusted Node DAO Members
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsRewards.sol — The Trusted Node DAO Rewards settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocol.sol — The Rocket Pool Protocol DAO (pDAO)
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolActions.sol — The Rocket Pool Network DAO Actions
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolProposal.sol — Manages protocol DAO proposals
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolProposals.sol — Manages protocol DAO proposals
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolVerifier.sol — Implements the protocol DAO optimistic fraud proof proposal system
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettings.sol — Protocol DAO settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsAuction.sol — Network auction settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsDeposit.sol — Network deposit settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsInflation.sol — RPL Inflation settings in RP
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMegapool.sol — Network megapool settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMinipool.sol — Network minipool settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNetwork.sol — Network auction settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNode.sol — Network auction settings
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsProposals.sol — Settings related to proposals in the protocol DAO
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsRewards.sol — Settings relating to RPL reward intervals
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsSecurity.sol — Protocol parameters relating to the security council
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurity.sol — The Rocket Pool Security Council DAO
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurityActions.sol — Executes proposals which affect security council members
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurityProposals.sol — Proposal contract for the security council
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurityUpgrade.sol — Proposal contract for the security council upgrade veto powers
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/deposit/RocketDepositPool.sol — Accepts user deposits and mints rETH; handles assignment of deposited ETH to megapools
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolDelegate.sol — This contract manages multiple validators belonging to an individual node operator.
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolDelegateBase.sol — All megapool delegate contracts must extend this base to include the expected deprecation functionality
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolFactory.sol — Performs deterministic deployment of megapool delegate contracts and handles deprecation of old ones
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolManager.sol — Handles protocol-level megapool functionality
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolPenalties.sol — Applies penalties to megapools for MEV theft
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolProxy.sol — Contains the initialisation and delegate upgrade logic for megapools.
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolStorageLayout.sol — The RocketMegapool contract storage layout
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolBase.sol — Contains the initialisation and delegate upgrade logic for minipools
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolBondReducer.sol — Handles bond reduction window and trusted node cancellation
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolDelegate.sol — Minipools exclusively DELEGATECALL into this contract it is never called directly
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolFactory.sol — Performs CREATE2 deployment of minipool contracts
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolManager.sol — Minipool creation
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolPenalty.sol — Non-upgradable contract which gives guardian control over maximum penalty rates
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolQueue.sol — Minipool queueing for deposit assignment
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolStorageLayout.sol — The RocketMinipool contract storage layout, shared by RocketMinipoolDelegate
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkBalances.sol — Oracle contract for network balance data
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkFees.sol — Network node demand and commission rate
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkPenalties.sol — Applies penalties to minipools for MEV theft
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkPrices.sol — Oracle contract for network token price data
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkRevenues.sol — Handles the calculations of revenue splits for the protocol's Universal Adjustable Revenue Split
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkSnapshots.sol — Accounting for snapshotting of values based on block numbers
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkSnapshotsTime.sol — Accounting for snapshotting of values based on block timestamps
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkVoting.sol — Accounting for snapshotting of governance related values based on block numbers
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDeposit.sol — Entry point for node operators to perform deposits for the creation of new validators on the network
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributor.sol — Execution layer reward fee recipient for non-smoothing pool minipool operators
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributorDelegate.sol — Contains the logic for RocketNodeDistributors
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributorFactory.sol — RocketNodeDistributor Create2 factory
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributorStorageLayout.sol — RocketNodeDistributor storage layout
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeManager.sol — Node registration and management
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeStaking.sol — Handles staking of RPL by node operators
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketClaimDAO.sol — Recipient of pDAO RPL from inflation. Performs treasury spends and handles recurring payments.
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketMerkleDistributorMainnet.sol — Mainnet merkle reward claim distributor
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketRewardsPool.sol — Holds RPL and ETH generated by the network for distribution each reward cycle
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketSmoothingPool.sol — Receives priority fees and MEV via fee_recipient
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/token/RocketTokenRETH.sol — rETH liquid staking token contract
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/token/RocketTokenRPL.sol — RPL token contract
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/AddressQueueStorage.sol — Address queue storage helper for RocketStorage data
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/AddressSetStorage.sol — Address set storage helper for RocketStorage data
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/BeaconStateVerifier.sol — Verifier for beacon state proofs
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/LinkedListStorage.sol — A linked list storage helper for the deposit requests queue data
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/LinkedListStorageHelper.sol — A linked list storage helper to test internal functions
-- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/SSZ.sol — Set of utilities for working with SSZ serialisation and merklelisation
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketBase.sol — Base contract inherited by all network contracts, providing RocketStorage access and access-control modifiers
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketStorage.sol — Central eternal storage contract holding all network state and contract address registrations
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketVault.sol — Vault holding ETH, RPL and rETH balances on behalf of network contracts, isolated from upgrades
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/auction/RocketAuctionManager.sol — Auction manager for selling slashed RPL for ETH
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/RocketDAOProposal.sol — Shared proposal management (creation, voting, execution) for the oDAO and Security Council
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrusted.sol — Oracle DAO (oDAO) membership and state
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedActions.sol — Oracle DAO member actions (join, leave, challenge, bond handling)
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedProposals.sol — Oracle DAO proposal types and execution
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedUpgrade.sol — Oracle DAO network contract upgrade management, with Security Council veto
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettings.sol — Base contract for Oracle DAO settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMembers.sol — Oracle DAO member settings (quorum, bond, challenge parameters)
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMinipool.sol — Oracle DAO minipool settings (scrub period, cancellation quorum)
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsProposals.sol — Oracle DAO proposal settings (cooldown, vote and execution windows)
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsRewards.sol — Oracle DAO rewards settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocol.sol — Protocol DAO (pDAO) entry point and bootstrap mode
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolActions.sol — Protocol DAO actions
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolProposal.sol — Protocol DAO on-chain proposal lifecycle and voting
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolProposals.sol — Protocol DAO proposal types and execution (settings, treasury, Security Council)
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolVerifier.sol — Optimistic fraud-proof verification of Protocol DAO voting power trees
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettings.sol — Base contract for Protocol DAO settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsAuction.sol — Protocol DAO auction settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsDeposit.sol — Protocol DAO deposit pool settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsInflation.sol — Protocol DAO RPL inflation settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMegapool.sol — Protocol DAO megapool settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMinipool.sol — Protocol DAO minipool settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNetwork.sol — Protocol DAO network settings (balances, prices, fees, commission)
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNode.sol — Protocol DAO node operator settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsProposals.sol — Protocol DAO proposal settings (vote phases, quorum, bonds)
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsRewards.sol — Protocol DAO rewards settings (claimer percentages, interval)
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsSecurity.sol — Protocol DAO Security Council settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurity.sol — Security Council membership and state
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurityActions.sol — Security Council member actions (join, leave, kick)
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurityProposals.sol — Security Council proposal types and execution
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurityUpgrade.sol — Security Council contract upgrade proposals and veto
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/deposit/RocketDepositPool.sol — Deposit pool accepting user ETH deposits and assigning ETH to the validator queue
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolDelegate.sol — Megapool delegate implementing node operator validator management, distribution and exits
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolDelegateBase.sol — Base contract for megapool delegate implementations
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolFactory.sol — Factory deploying per-node megapool proxy contracts
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolManager.sol — Megapool manager for validator registration and beacon state proof submission
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolPenalties.sol — Oracle DAO-applied megapool penalties
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolProxy.sol — Per-node megapool proxy forwarding calls to the megapool delegate
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolStorageLayout.sol — Shared storage layout for megapool proxy and delegate
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolBase.sol — Minipool proxy base forwarding calls to the minipool delegate
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolBondReducer.sol — Minipool bond reduction process
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolDelegate.sol — Minipool delegate implementing legacy minipool validator logic
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolFactory.sol — Factory deploying minipool contracts
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolManager.sol — Minipool registry and lifecycle management
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolPenalty.sol — Minipool penalty rates
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolQueue.sol — Legacy minipool deposit queue
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolStorageLayout.sol — Shared storage layout for minipool base and delegate
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkBalances.sol — Oracle DAO submission of network ETH and rETH balances
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkFees.sol — Network node commission fee calculation
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkPenalties.sol — Oracle DAO submission of network penalties
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkPrices.sol — Oracle DAO submission of the RPL price
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkRevenues.sol — Network revenue split between node operators, rETH holders and the pDAO
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkSnapshots.sol — Block-number based snapshot storage for historical values
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkSnapshotsTime.sol — Timestamp based snapshot storage for historical values
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkVoting.sol — Voting power and delegation for the Protocol DAO
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDeposit.sol — Node operator ETH deposits for creating validators and credit handling
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributor.sol — Per-node fee distributor proxy
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributorDelegate.sol — Fee distributor delegate splitting execution layer rewards between node and rETH
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributorFactory.sol — Factory deploying per-node fee distributor proxies
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributorStorageLayout.sol — Shared storage layout for fee distributor proxy and delegate
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeManager.sol — Node operator registration and node settings
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeStaking.sol — Node operator RPL staking, unstaking and withdrawal
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketClaimDAO.sol — Protocol DAO treasury and recurring payment contracts
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketMerkleDistributorMainnet.sol — Merkle distributor for node operator RPL and ETH reward claims
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketRewardsPool.sol — Rewards interval submission and distribution of RPL inflation and smoothing pool rewards
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketSmoothingPool.sol — Smoothing pool holding pooled execution layer rewards
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/token/RocketTokenRETH.sol — rETH liquid staking token
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/token/RocketTokenRPL.sol — RPL token with inflation
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/AddressQueueStorage.sol — Address queue storage helper for RocketStorage data
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/AddressSetStorage.sol — Address set storage helper for RocketStorage data
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/BeaconStateVerifier.sol — Verifier for beacon state proofs
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/LinkedListStorage.sol — A linked list storage helper for the deposit requests queue data
+- [smart_contract] https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/SSZ.sol — Set of utilities for working with SSZ serialisation and merkleisation
 
 ## Asset notes
 
