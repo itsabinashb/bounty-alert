@@ -1,6 +1,6 @@
-# USDT0
+# TENET
 
-- Page: https://immunefi.com/bug-bounty/usdt0/scope/
+- Page: https://immunefi.com/bug-bounty/tenet/scope/
 - Max bounty: $6,000,000
 - KYC required: yes
 - Paused: no
@@ -90,7 +90,7 @@ Critical Smart Contracts reports are reports that affect USDT redemptions on Eth
 For critical smart contract bugs, the reward amount is 10% of the funds directly affected, up to a maximum of USD 6 000 000 for vulnerabilities affecting EVM-compatible chains and USD 1 000 000 for vulnerabilities affecting non-EVM chains. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of USD 50 000 is to be rewarded in order to incentivize security researchers against withholding a critical bug report.
 
 
-USDT0 is built on LayerZero, using the OFT v2 standard. Reports with impacts that are  already covered under the LayerZero Bug Bounty Program will be forwarded to the relevant LayerZero Bug Bounty Program. If the report is accepted by LayerZero's program, rewards will be determined and paid through their bounty program. Additional rewards from the USDT0 program for such issues are discretionary and may be awarded by the USDT0 team.
+TENET is built on LayerZero, using the OFT v2 standard. Reports with impacts that are  already covered under the LayerZero Bug Bounty Program will be forwarded to the relevant LayerZero Bug Bounty Program. If the report is accepted by LayerZero's program, rewards will be determined and paid through their bounty program. Additional rewards from the TENET program for such issues are discretionary and may be awarded by the TENET team.
 
 
 For the Protocol Insolvency impact, the amount considered at risk is the amount of USDT tokens kept in the USDT0 lockbox on ETH.
@@ -103,7 +103,7 @@ __Repeatable Attack Limitations__
 
 __Reward Payment Terms__
 
-Payouts are handled by the USDT0 team directly and are denominated in USD. However, payments are done in Fiat USD via wire transfer or USDT and USDT0.
+Payouts are handled by the TENET team directly and are denominated in USD. However, payments are done in Fiat USD via wire transfer or USDT and USDT0.
 
 The calculation of the net amount rewarded is based on the average price between CoinMarketCap.com and CoinGecko.com at the time the bug report was submitted. No adjustments are made based on liquidity availability.
 
