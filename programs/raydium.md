@@ -153,7 +153,20 @@ Payouts are handled by the __Raydium__ team directly and are denominated in USD.
 
 ## Out of scope (program-specific)
 
+**Raydium AMMv4
+**
 Raydium's AMMv4 is currently in Status 6, which means it does not share liquidity to OpenBook (or Serum). This Status will not change and AMMv4 is pending an upgrade to remove OpenBook depenencies, as such, bugs pertaining to OpenBook markets, OpenBook open orders, or anything related to the OpenBook codebase that is not being used are considered out of scope for this bug bounty program.
+
+**MEV (Maximal Extractable Value) is Not Within Scope**
+MEV strategies whose profitability depends on a specific transaction ordering, front-running, back-running, or sandwich attacks, and that do not exploit an underlying vulnerability in the protocol, are not eligible for a bounty.
+This exclusion applies only to MEV strategies that do not exploit an underlying vulnerability in the protocol's smart contracts or infrastructure. Vulnerabilities that require MEV techniques to be exploited remain in scope, provided they demonstrate an eligible impact under the program. This includes, but is not limited to:
+
+- Front-running or back-running of trades, liquidations, or arbitrage opportunities
+- Sandwich attacks on swaps or liquidity operations
+- Price manipulation achievable solely through MEV bot activity without a protocol-level flaw
+- Profit extracted by block producers or validators through transaction reordering
+
+Submissions that describe an MEV strategy rather than a discrete, exploitable vulnerability in the protocol's smart contracts or infrastructure will be closed as out of scope.
 
 ## Out of scope and rules
 

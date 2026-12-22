@@ -164,6 +164,13 @@ The following are out of scope for this program:
 - Testing third-party systems as the primary attack vector
 - Public disclosure of an unpatched vulnerability before resolution and authorization
 
+
+- Any vulnerability whose root cause is in a third-party dependency (code outside the leather-io GitHub organization, for example the @stacks packages). Please report it to that dependency's maintainers instead.
+  - Exception: it is in scope if the proof-of-concept shows that it causes a Critical impact listed in this program on an in-scope asset.
+  - This rule does not apply to code in our own repositories, including code copied or adapted from other projects, or to mistakes in how we use or configure a dependency.
+  - Dependency vulnerabilities that are already public, for example in a CVE or a security advisory, are out of scope at any severity.
+  - This rule takes precedence over Primacy of Impact.
+
 ## Out of scope and rules
 
 (none)

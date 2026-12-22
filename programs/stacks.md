@@ -186,6 +186,11 @@ Payouts are handled by the _Stacks Endowment team_ directly and are denominated 
   - HTTP requests that may trigger a local denial of service (including event observers like the stacks-signer binary).
 - For Blockchain/DLT reports, please note: *attacks are restricted to the Stacks blockchain RPC/P2P ports*
 
+Any vulnerability whose root cause is in a third-party dependency (code we do not maintain). Please report it to that dependency's maintainers instead.
+- Exception: it is in scope if the proof-of-concept shows that it causes a Critical impact listed in this program on an in-scope asset.
+- This rule does not apply to code in our own repositories, including code copied or adapted from other projects, or to mistakes in how we use or configure a dependency.
+- The rule on findings that are already public still applies.
+
 ## Out of scope and rules
 
 .
