@@ -11,16 +11,16 @@
 
 ## Assets in scope (6)
 
-- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/ForgeFactoryV2.sol — ForgeFactoryV2 and ForgeVaultV2Deployer (not deployed - source at commit)
-- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/ForgeVaultV2.sol — ForgeVaultV2 (not deployed - source at commit)
-- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/interfaces/IPortfolioSealLike.sol — IPortfolioSealLike (not deployed - source at commit)
-- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/MeridianMath.sol — MeridianMath (not deployed - source at commit)
-- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/WaterfallDistributor.sol — WaterfallDistributor (not deployed - source at commit)
+- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/ForgeFactoryV2.sol — ForgeFactoryV2 and ForgeVaultV2Deployer (not deployed - source at commit)
+- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/ForgeVaultV2.sol — ForgeVaultV2 (not deployed - source at commit)
+- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/interfaces/IPortfolioSealLike.sol — IPortfolioSealLike (not deployed - source at commit)
+- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/libraries/MeridianMath.sol — MeridianMath (not deployed - source at commit)
+- [smart_contract] https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/libraries/WaterfallDistributor.sol — WaterfallDistributor (not deployed - source at commit)
 - [smart_contract] https://snowtrace.io/address/0x156102CBe1DEA177cF2c5C68CaE5B7837d5C46f3 — PortfolioSeal
 
 ## Asset notes
 
-**Vault contracts.** ForgeVaultV2, its factory and the loss waterfall are not deployed yet. Their source at commit a10a5ff088a31251234745d614b290db408bf0c8 of https://github.com/PlyraCode/plyra-protocol is in scope: src/forge/ForgeVaultV2.sol, src/forge/ForgeFactoryV2.sol (with ForgeVaultV2Deployer), src/libraries/WaterfallDistributor.sol, src/libraries/MeridianMath.sol and src/forge/interfaces/IPortfolioSealLike.sol. ForgeVaultV2 has no owner or admin. Plyra will deploy the vault contracts from this commit without further changes. If Plyra adds or changes a vault contract, its commit is added to this page before the contract holds any funds. Reports on them are judged on that source, deployed locally as described under Proof of concept. When the vault contracts are deployed, this page is updated to list the deployed addresses. Until that update is published, the source at the listed commit stays in scope and the deployed contracts are not. From the date of the update, the deployed contracts are in scope instead of the commit. Each report is judged under the program as it was when the report was submitted.
+**Vault contracts.** ForgeVaultV2, its factory and the loss waterfall are not deployed yet. Their source at commit 40d69402835026df50ef90aa95c92cd2aed10d41 of https://github.com/PlyraCode/plyra-protocol is in scope: src/forge/ForgeVaultV2.sol, src/forge/ForgeFactoryV2.sol (with ForgeVaultV2Deployer), src/libraries/WaterfallDistributor.sol, src/libraries/MeridianMath.sol and src/forge/interfaces/IPortfolioSealLike.sol. ForgeVaultV2 has no owner or admin. Plyra will deploy the vault contracts from this commit without further changes. If Plyra adds or changes a vault contract, its commit is added to this page before the contract holds any funds. Reports on them are judged on that source, deployed locally as described under Proof of concept. When the vault contracts are deployed, this page is updated to list the deployed addresses. Until that update is published, the source at the listed commit stays in scope and the deployed contracts are not. From the date of the update, the deployed contracts are in scope instead of the commit. Each report is judged under the program as it was when the report was submitted.
 
 Anything not listed under Assets in Scope is out of scope.
 
@@ -113,7 +113,9 @@ The behaviour below is expected and is not a vulnerability on its own. A report 
 
 (none)
 
-## Known issues (2)
+## Known issues (4)
 
+- ForgeVaultV2: a tranche's last share could leave while the tranche carried part of a gathered loss, so a later veto or recovery landed on a tranche with no shares and that cash was stuck. Reported through this program December 21, 2026; fixed at commit 40d6940. (https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/README.md#known-issues)
 - ForgeVaultV2: deposit() settles yield when it does not need to (Hexens PLYRA1-10, informational, acknowledged, not fixed) (https://hexens.io/audit-reports/plyra-protocol-nov-2026)
 - ForgeVaultV2: idle cash is included in the loss waterfall (Hexens PLYRA1-3, informational, acknowledged, not fixed) (https://hexens.io/audit-reports/plyra-protocol-nov-2026)
+- ForgeVaultV2: in an Active pool with a tranche short of its allocation of the capital out, the tranches together could release more than the idle cash, so one holder's exit could take another holder's exit window. Reported through this program December 21, 2026; fixed at commit 40d6940. (https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/README.md#known-issues)
