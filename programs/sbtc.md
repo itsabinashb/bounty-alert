@@ -63,6 +63,11 @@ Payouts are handled by the Stacks Endowment team directly and are denominated in
 - Any findings requiring access to or the cooperation of a Bitcoin miner.
 - Any theoretical attacks without substantial evidence and supporting documentation.
 - Any automated scanner findings or fuzz test results without an associated functional proof-of-concept.
+- Vulnerabilities whose root cause is in a third-party dependency, meaning code we do not maintain. Please report them to that dependency's maintainers as well.
+  - Exception: the vulnerability is in scope if the report includes a proof of concept showing that it causes a Critical impact listed in this program on an in-scope asset.
+  - If the proof of concept instead shows a lower-severity impact listed in this program, we will assess the report case by case. Whether to pay a reward, and how much, is at our discretion.
+  - This rule does not apply to code in our own repositories, including code copied or adapted from other projects, or to mistakes in how we use a dependency.
+  - All other rules of this program, including the exclusion for findings that are already public or known to us, still apply.
 
 ## Out of scope and rules
 
