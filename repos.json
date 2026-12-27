@@ -328,7 +328,7 @@
  "stacks-network/stacks-core@main": "582c1c238f4106f90655e173b3b8835839d212e9",
  "stacks-sbtc/sbtc@main": "f5095d26809edf99e4868e1503eae9cdb0748127",
  "stargate-protocol/stargate-v2@main": "c5faebd77f3a95719225395a1bb664fe75ba648f",
- "status-im/nimbus-eth2@stable": "51b25eb399f41c94937527c93669affba5664332",
+ "status-im/nimbus-eth2@stable": "0608140f37b2abf9ac3a3bbc1d5579fc0904e019",
  "strata-markets/contracts@tranches": "2be97f9b22c34e536475e6ea28370073a97b94c0",
  "succinctlabs/sp1@main": "7534b7c89e2747b42a2b989abc9c2a7518118ab8",
  "swaylend/swaylend-monorepo@develop": "e1234202f28fb6dc8dfee4e9d4205a3aa60c88a0",
