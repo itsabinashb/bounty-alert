@@ -9,13 +9,17 @@
 - PoC required for: smart_contract - critical, smart_contract - high, smart_contract - medium
 - End date: (none)
 
-## Assets in scope (46)
+## Assets in scope (50)
 
 - [smart_contract] https://github.com/enzymefinance/protocol-onyx-dev/blob/d8a522d6ca58af9dbb831dad2b8045a88952e468/src/components/issuance/redeem-handlers/SyncRedeemHandler.sol — SyncRedeemHandler
-- [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/61ef53d2dfd17d83183d832529b148e6e15c26ab/src/components/automations/chainlink-cre/CreWorkflowConsumer.sol — CreWorkflowConsumer
+- [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/61ef53d2dfd17d83183d832529b148e6e15c26ab/src/components/automations/chainlink-cre/CreWorkflowConsumer.sol — CreWorkflowConsumer - Live
 - [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/61ef53d2dfd17d83183d832529b148e6e15c26ab/src/components/lists/SharesOwnedAddressList.sol — SharesOwnedAddressList
 - [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/61ef53d2dfd17d83183d832529b148e6e15c26ab/src/infra/lists/address-list/OwnableAddressList.sol — OwnableAddressList
 - [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/6bde0489b1a3196e6290b59e119748ecbeb8b8e4/src/components/fees/performance-fee-trackers/ContinuousFlatRatePerformanceFeeTracker.sol — ContinuousFlatRatePerformanceFeeTracker
+- [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/78e1a2c2978c81b96b36e5a21370640c3fe8203f/src/components/automations/chainlink-cre/CreWorkflowConsumer.sol — CreWorkflowConsumer - Latest audited
+- [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/78e1a2c2978c81b96b36e5a21370640c3fe8203f/src/components/lists/SharesOwnedBytes32List.sol — SharesOwnedBytes32List
+- [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/78e1a2c2978c81b96b36e5a21370640c3fe8203f/src/infra/lists/bytes32-list/OwnableBytes32List.sol — OwnableBytes32List
+- [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/78e1a2c2978c81b96b36e5a21370640c3fe8203f/src/infra/registries/AddressDataRegistry.sol — AddressDataRegistry
 - [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/7b48d243f505b362cd6f1fcf723c21bc8b047c06/src/components/issuance/deposit-handlers/ERC7540LikeDepositQueue.sol — ERC7540LikeDepositQueue
 - [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/7b48d243f505b362cd6f1fcf723c21bc8b047c06/src/components/issuance/deposit-handlers/SharesMintHandler.sol — SharesMintHandler
 - [smart_contract] https://github.com/enzymefinance/protocol-onyx/blob/7b48d243f505b362cd6f1fcf723c21bc8b047c06/src/components/issuance/deposit-handlers/SyncDepositHandler.sol — SyncDepositHandler

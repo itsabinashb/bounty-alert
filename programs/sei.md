@@ -145,7 +145,7 @@ Vulnerabilities that allow a proposal to pass, or to take effect, without the re
 ## Reward notes
 
 Rewards are distributed according to the impact the vulnerability could otherwise cause based on the Impacts in Scope table further below.
-
+ 
 __Reward Calculation for Critical Level Reports__
 
 For Critical Blockchain/DLT vulnerabilities, rewards are determined based on the ratio between the total funds at risk—including all affected projects built on the Sei blockchain—and the Sei market capitalization, calculated as the average market cap reported by CoinMarketCap and CoinGecko at the time the report is submitted.
@@ -221,6 +221,6 @@ If an attack requires the attacker to be a block proposer (or equivalent privile
 
 (none)
 
-## Known issues (1)
+## Known issues (0)
 
-- Dupe of 84763 (https://bugs.immunefi.com/magnus/826/projects/337/reports/84763)
+(none)

@@ -3,7 +3,7 @@
 - Page: https://immunefi.com/bug-bounty/ostium/scope/
 - Max bounty: $200,000
 - KYC required: yes
-- Paused: no
+- Paused: yes
 - Invite only: no
 - Program type: Smart Contract, Websites and Applications
 - PoC required for: websites_and_applications - critical, websites_and_applications - high, smart_contract - critical, smart_contract - high
