@@ -12,7 +12,7 @@
 ## Assets in scope (2)
 
 - [smart_contract] https://github.com/Gearbox-protocol/security/blob/main/bug-bounty/v3_1-scope.md — The list of repositories containing all relevant contracts, as well as sources for discovering active deployments.
-- [smart_contract] https://wwwimmunefi.com — Primacy of Impact (primacy of impact)
+- [smart_contract] https://immunefi.com — Primacy of Impact (primacy of impact)
 
 ## Asset notes
 

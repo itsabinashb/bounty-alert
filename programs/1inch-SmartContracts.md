@@ -139,6 +139,10 @@ These impacts are out of scope for this bug bounty program.
 * Submitting AI-generated reports  
 * Spamming forms or account creation flows (even with low volume)
 
+**Specific Contracts:**
+
+* The RangeAmountCalculator extension (contracts/extensions/RangeAmountCalculator.sol in 1inch/limit-order-protocol). This extension is unaudited and no fixes or changes are planned. Any reports concerning this contract are out of scope and will not be eligible for a reward.
+
 ## Out of scope and rules
 
 (none)
