@@ -11,7 +11,7 @@
 
 ## Assets in scope (24)
 
-- [smart_contract] https://docs.pareto.credit/developers/addresses/product/credit-vaults
+- [smart_contract] https://docs.pareto.credit/developers/addresses/product/credit-vaults/
 - [smart_contract] https://etherscan.io/address/0x0b4F695B05902efc14344d19ED1d0B0E061C8A3E — Fasanara Digital Vault Queue (Ethereum)
 - [smart_contract] https://etherscan.io/address/0x14B8E918848349D1e71e806a52c13D4e0d3246E0 — Adaptive Frontier Vault Contract (Ethereum)
 - [smart_contract] https://etherscan.io/address/0x17E9Ab2992dfecBe779a06A92a6cDB9fE6aEeEf3 — FalconX Vault Strategy (Ethereum)
