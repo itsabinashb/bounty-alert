@@ -120,8 +120,11 @@ Only the assets and impacts listed on this page are in scope.
 To close a report as a known issue, Ava Labs needs evidence that the issue was documented before the report arrived. Both routes can be used:
 
 - **Public list.** Each entry has a link (audit report, GitHub issue or documentation), the asset and the date of discovery.
-- **Private known issues.** Shared with Immunefi privately, or added in the Immunefi dashboard before the report arrives. Researchers don't see them.
-
+- **Private known issues.** Ava Labs does not publish all of its known issues, so an issue can be known even when it is not listed on this page.
+  - An issue is known if Ava Labs knew about it before the report was submitted and can show it, including when a fix exists but is not deployed yet.
+  - As part of the closure, Ava Labs shares with Immunefi a dated record from before the submission, such as an internal ticket, a pull request, a scan result, an earlier report, an audit report, an email or a chat message.
+  - Immunefi reviews the record and keeps it confidential. A researcher who disagrees with the closure can request mediation.
+  - A report that shows the exploit still works against a fix that is already deployed on mainnet is not a known issue.
 Audits: [https://github.com/ava-labs/audits](https://github.com/ava-labs/audits). Unfixed findings in a published audit report count as known issues, even when they are not on the public list.
 
 ## Proof of concept requirements

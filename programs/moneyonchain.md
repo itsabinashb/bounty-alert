@@ -105,12 +105,12 @@ We tailored the program’s impacts to the protocol guarantees: maintaining solv
 
 ## Rewards
 
-- [smart_contract] Critical: maxReward=$10,000, minReward=$5,000, rewardCalculationPercentage=10, rewardModel=range
-- [smart_contract] High: maxReward=$5,000, minReward=$2,500, rewardModel=range
+- [smart_contract] Critical: maxReward=$10,000, minReward=$4,000, rewardCalculationPercentage=10, rewardModel=range
+- [smart_contract] High: maxReward=$5,000, minReward=$1,500, rewardModel=range
 - [smart_contract] Medium: maxReward=$2,500, minReward=$1,000, rewardModel=range
 - [smart_contract] Low: fixedReward=$1,000, rewardModel=fixed
-- [websites_and_applications] Critical: maxReward=$10,000, minReward=$5,000, otherImpactMaxReward=$0, rewardModel=range
-- [websites_and_applications] High: maxReward=$5,000, minReward=$2,500, rewardModel=range
+- [websites_and_applications] Critical: maxReward=$10,000, minReward=$4,000, otherImpactMaxReward=$0, rewardModel=range
+- [websites_and_applications] High: maxReward=$5,000, minReward=$1,500, rewardModel=range
 - [websites_and_applications] Medium: maxReward=$2,500, minReward=$1,000, rewardModel=range
 
 ## Reward notes
