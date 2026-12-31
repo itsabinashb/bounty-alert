@@ -13,7 +13,7 @@
 
 - [smart_contract] https://github.com/NexusMutual/smart-contracts/tree/master — Master candidate Branch - excluding /contracts/modules/assessment and /contracts/modules/governance
 - [smart_contract] https://github.com/NexusMutual/smart-contracts/tree/release-candidate — Release candidate Branch - excluding /contracts/modules/assessment and /contracts/modules/governance
-- [smart_contract] https://www.immunefi.com — Primacy of Impact (primacy of impact)
+- [smart_contract] https://immunefi.com — Primacy of Impact (primacy of impact)
 
 ## Asset notes
 

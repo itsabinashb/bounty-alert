@@ -47,7 +47,7 @@
 - [smart_contract] https://explorer.hiro.so/txid/SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.swap-ststx-ststxbtc-v4?chain=mainnet — swap-ststx-ststxbtc-v4
 - [smart_contract] https://explorer.hiro.so/txid/SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.withdraw-data-stbtc?chain=mainnet — withdraw-data-stbtc
 - [smart_contract] https://explorer.hiro.so/txid/SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.withdraw-data-stx-v2?chain=mainnet — withdraw-data-stx-v2
-- [smart_contract] https://www.immunefi.com — Primacy of Impact (primacy of impact)
+- [smart_contract] https://immunefi.com — Primacy of Impact (primacy of impact)
 
 ## Asset notes
 

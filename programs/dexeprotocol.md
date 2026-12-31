@@ -21,11 +21,11 @@
 - [smart_contract] https://bscscan.com/address/0xFEB26AAB75638440B3CEFe8B10de6118972f9C6B — PoolRegistry
 - [smart_contract] https://bscscan.com/address/0xaB9d2a2347D5fF5B760C0226C52d5C673b8D9e44 — CoreProperties
 - [smart_contract] https://bscscan.com/address/0xc7730074736c10ed0d3F928A10Ee4162DA9a7983 — PriceFeed
-- [smart_contract] https://www.immunefi.com — Primacy of Impacts (primacy of impact)
+- [smart_contract] https://immunefi.com — Primacy of Impacts (primacy of impact)
 
 ## Asset notes
 
-How DEXE Protocol works: [https://whitepaper.dexe.network/](https://whitepaper.dexe.network/)
+How DEXE Protocol works: [https://whitepaper.dexe.network/](https://whitepaper.dexe.network/).
 
 ## Impacts in scope (16)
 

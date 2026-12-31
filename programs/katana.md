@@ -24,8 +24,8 @@
 - [smart_contract] https://etherscan.io/address/0x8F45F7ACD4b9FC0B446902790F304d444dfF949b — vbETH LayerZero Share OFT Adapter
 - [smart_contract] https://etherscan.io/address/0x8d09C41229F07AD098ffB5faD239Dd87D2c131D4 — vbWBTC LayerZero Share OFT Adapter
 - [smart_contract] https://etherscan.io/address/0xb5bADA33542a05395d504a25885e02503A957Bb3 — vbUSDC LayerZero Share OFT Adapter
+- [smart_contract] https://immunefi.com — Primacy of Impact (primacy of impact)
 - [smart_contract] https://immunefi.com/bug-bounty/katana/information/ — Primacy of Impact
-- [smart_contract] https://katana.network/ — Primacy of Impact (primacy of impact)
 - [smart_contract] https://katanascan.com/address/0x053FA9b934b83E1E0ffc7e98a41aAdc3640bB462 — NativeConverter vbUSDT
 - [smart_contract] https://katanascan.com/address/0x0913DA6Da4b42f538B445599b46Bb4622342Cf52 — WBTC (aka vbWBTC)
 - [smart_contract] https://katanascan.com/address/0x106F7D67Ea25Cb9eFf5064CF604ebf6259Ff296d — vKAT
